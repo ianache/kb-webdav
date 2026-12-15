@@ -1,0 +1,10 @@
+erDiagram
+    CLIENTE ||--o{ ESPACIO_DOCUMENTAL : "organiza"
+    CLIENTE ||--o| CUOTA : "tiene (inf.)"
+    CUOTA ||--o| USO_CUOTA : "se calcula (derivado)"
+    ESPACIO_DOCUMENTAL ||--o{ DOCUMENTO : "contiene"
+    ESPACIO_DOCUMENTAL ||--o{ PERMISO : "define"
+    DOCUMENTO ||--o{ VERSION : "tiene"
+    DOCUMENTO |o--o{ BLOQUEO : "puede tener"
+    DOCUMENTO ||--o{ REGISTRO_AUDITORIA : "genera"
+    ESPACIO_DOCUMENTAL }o--|| BACKEND_ALMACENAMIENTO : "se almacena en (inf.)"

@@ -1,0 +1,18 @@
+{
+  "run_id": "RUN-001",
+  "task": "T01",
+  "hash_algorithm": "sha256",
+  "verified_at": "2026-12-13T23:11:50-05:00",
+  "verified_against": "gates/G0/evidence/g0-scope-and-sources.md",
+  "sources": [
+    {"id": "SRC-01", "resource": "raw_content/01-PROBLEM_STATEMENT.md", "sha256": "ecaab397106afa9d093943d71869188aa8c58c752be8679e7fe8e9e454ebdb36", "match_g0": true},
+    {"id": "SRC-02", "resource": "raw_content/02-REQUIREMENTS.md", "sha256": "dbee5bf463124cf8a926595acf7fbfcd86e7c5351fe745702f61b0bd0f034c79", "match_g0": true},
+    {"id": "SRC-03", "resource": "raw_content/03-STAKEHOLDERS_CONTEXT.md", "sha256": "89fa9c3d67895d8e221922868dea62ed8f44a40fc840a0b2a8487a025101542e", "match_g0": true},
+    {"id": "SRC-04", "resource": "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md", "sha256": "4d426fd86feafad75817b2719e562e86e7aaf3883fd5e485862c848c94f21399", "match_g0": true},
+    {"id": "SRC-05", "resource": "raw_content/05-USE_CASES_SCENARIOS.md", "sha256": "ec29d54b08f319a9b4845281ca1eeaf5fca48000abc0b65f1d552a2943bbf78e", "match_g0": true},
+    {"id": "SRC-06", "resource": "raw_content/06-ARCHITECTURE_VISION.md", "sha256": "307fb5a08330d7831c7573873edecf7ac7f75aad6b8746522c6339724027248b", "match_g0": true},
+    {"id": "SRC-07", "resource": "raw_content/07-INTEGRATION_CONSIDERATIONS.md", "sha256": "fa080feb9022c4bf76921d034e54de4e332dcd7120cdb4465bdcfca3fc6183e7", "match_g0": true},
+    {"id": "SRC-08", "resource": "raw_content/README.md", "sha256": "14790a70ef40e81affcecc3f45d01e66aabe978676fb52729f019520dea84a31", "match_g0": true}
+  ],
+  "business_baseline": {"BR": "no existe", "IMD": "no existe", "TRM": "no existe", "status": "pendiente en business-knowledge (V-01)"}
+}

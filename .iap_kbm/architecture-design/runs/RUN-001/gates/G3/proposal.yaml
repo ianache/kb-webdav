@@ -1,0 +1,7 @@
+result: READY
+checks:
+- ADR-001 a 005 validados; marcadores de bloqueo retirados; render mmdc y T-01..T-06
+  pendientes
+evidence_refs:
+- D:\02-PERSONAL\01-PROJECTS\44-test-marketplace-plugins\.iap_kbm\architecture-design\runs\RUN-001\gates\G3\evidence\g3-review.md
+recorded_at: '2026-12-13T22:13:56-05:00'

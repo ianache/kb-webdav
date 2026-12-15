@@ -1,0 +1,7 @@
+result: READY
+checks:
+- Superficies de cambio de US-001 a US-014 identificadas
+- 'Riesgo aceptado por human:ilver: lista PII del CISO y casos negativos pendientes'
+evidence_refs:
+- D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G5/evidence/validacion-G5-riesgo-huecos-aceptado-2026-12-14.md
+recorded_at: '2026-12-14T22:52:40-05:00'

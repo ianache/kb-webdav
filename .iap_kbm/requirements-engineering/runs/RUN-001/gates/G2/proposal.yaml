@@ -1,0 +1,10 @@
+result: READY
+checks:
+- business-knowledge RUN-001 G0–G6 aprobados por human:ilver (G6 aprobado 2026-12-14T20:00:42-05:00)
+- 'Línea base: BCP-001, BO-001..006, STK-001..012, BCAP-001..006, BR-001..019, IMD-001,
+  BSN-001..005, TRM-001..018, CTLG-TRM'
+- 'Riesgos aceptados heredados: BO-005 sin BR propia; cifra de BR-019 pendiente; CNF-04
+  compliance; advertencia OKF de BR'
+evidence_refs:
+- D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G6/evidence/riesgos-aceptados-G6-lote.md
+recorded_at: '2026-12-14T20:12:20-05:00'

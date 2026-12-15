@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G4/evidence/validacion-G4-readiness-riesgo-aceptado-2026-12-14.md
+  sha256: 6af71bab273a7e6f7e01eb52d95ba8d6562e8902c8209c44263f46f74ec65127
+at: '2026-12-14T22:35:10-05:00'
+actor_authenticated_by_script: false

@@ -1,0 +1,457 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: 932cc09af1a946b6b908383a4ca746e5
+    evidence:
+    - path: tasks/T01/evidence/RCP-001-webdav-document-management-7.md
+      sha256: 9d9a9ecf5a9771010f1482581144c4c6782b5bee8ebba80c9d09c1f5e3be564b
+      source: requirements/context-packs/RCP-001-webdav-document-management.md
+    - path: tasks/T01/evidence/evidence-register-7.json
+      sha256: 676df4f6c7483ba4c6e2a5605b5d94e7dbb9eded8d4220e0033aa866d3c27958
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/evidence/T01/evidence-register.json
+    - path: tasks/T01/evidence/RCP-001-webdav-document-management-7.md
+      sha256: 9d9a9ecf5a9771010f1482581144c4c6782b5bee8ebba80c9d09c1f5e3be564b
+      source: requirements/context-packs/RCP-001-webdav-document-management.md
+    - path: tasks/T01/evidence/evidence-register-7.json
+      sha256: 676df4f6c7483ba4c6e2a5605b5d94e7dbb9eded8d4220e0033aa866d3c27958
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/evidence/T01/evidence-register.json
+    at_risk: null
+    updated_at: '2026-12-14T22:16:22-05:00'
+    first_started_at: '2026-12-13T23:04:41-05:00'
+    finished_at: '2026-12-14T22:16:22-05:00'
+    execution_count: 7
+    claude_session: fa54c0cc-50a8-46c5-b899-09af75188367
+    previous_evidence:
+    - path: tasks/T01/evidence/RCP-001-webdav-document-management-6.md
+      sha256: 577e7994d8a732c69c765b0cbd1b5557b935ff3b95fb669e9b951f0081a9bf0b
+      source: requirements/context-packs/RCP-001-webdav-document-management.md
+    - path: tasks/T01/evidence/evidence-register-6.json
+      sha256: e775338f1ae61eaa7eda5fb3623a36f6553d4d16579f53969f98376a0ead1d63
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/evidence/T01/evidence-register.json
+    - path: tasks/T01/evidence/RCP-001-webdav-document-management-6.md
+      sha256: 577e7994d8a732c69c765b0cbd1b5557b935ff3b95fb669e9b951f0081a9bf0b
+      source: requirements/context-packs/RCP-001-webdav-document-management.md
+    - path: tasks/T01/evidence/evidence-register-6.json
+      sha256: e775338f1ae61eaa7eda5fb3623a36f6553d4d16579f53969f98376a0ead1d63
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/evidence/T01/evidence-register.json
+  T02:
+    status: DONE
+    execution_id: 64e48d60d2e74caf88fd8b01c7c03c58
+    evidence:
+    - path: tasks/T02/evidence/RCP-001-EPC-001.md
+      sha256: 7fffddc610b646554acb19073f0c9d37d07ad40015057f51753777e651c2f162
+      source: requirements/context-packs/epics/RCP-001-EPC-001.md
+    - path: tasks/T02/evidence/RCP-001-EPC-002.md
+      sha256: 78580cf9132638d7892f92911fb475f63b0339be26f34dde67545a7492a1e230
+      source: requirements/context-packs/epics/RCP-001-EPC-002.md
+    - path: tasks/T02/evidence/RCP-001-EPC-003.md
+      sha256: 7a0341a86cab4cf8ee3b4e3b71a9c4d0fd85cf9dba53d3fbd21dc84ad3121711
+      source: requirements/context-packs/epics/RCP-001-EPC-003.md
+    - path: tasks/T02/evidence/RCP-001-EPC-004.md
+      sha256: 57020e75a6e6bddbbb28bb90b9e92aa1167d7887f91e23221790658a854b3112
+      source: requirements/context-packs/epics/RCP-001-EPC-004.md
+    - path: tasks/T02/evidence/RCP-001-US-001.md
+      sha256: 6fac390f97c198634fb78864a2bac31d77a8087d8f76753b02558d387ca9bd05
+      source: requirements/context-packs/user-stories/RCP-001-US-001.md
+    - path: tasks/T02/evidence/RCP-001-US-002.md
+      sha256: 38aa925c1dcde84c6f1766ba26bd7f528bab7fdc55e27e383a48275fd9f28a0a
+      source: requirements/context-packs/user-stories/RCP-001-US-002.md
+    - path: tasks/T02/evidence/RCP-001-US-003.md
+      sha256: 165d0a9ecb795639daa1771ef7bce30f788d0702ab76a4acfae94c4737b94453
+      source: requirements/context-packs/user-stories/RCP-001-US-003.md
+    - path: tasks/T02/evidence/RCP-001-US-004.md
+      sha256: 26436adf4f9299b07db4df05e01640d06f7d73ae70dae228b0c5b49f178f7e6e
+      source: requirements/context-packs/user-stories/RCP-001-US-004.md
+    - path: tasks/T02/evidence/RCP-001-US-005.md
+      sha256: 5e9f39d1902427f1d3f73b3c33b19e9e6b0c31250628ab1dd573af6a82e0e589
+      source: requirements/context-packs/user-stories/RCP-001-US-005.md
+    - path: tasks/T02/evidence/RCP-001-US-006.md
+      sha256: d8edc01573210561b805487d672ae0b6c838cc7d8723714cf9328278eab8a5d4
+      source: requirements/context-packs/user-stories/RCP-001-US-006.md
+    - path: tasks/T02/evidence/RCP-001-US-007.md
+      sha256: 3b4f13608778a86cd2a6cea1a045a633bd65395c9b1895746564dac91e1da400
+      source: requirements/context-packs/user-stories/RCP-001-US-007.md
+    - path: tasks/T02/evidence/RCP-001-US-008.md
+      sha256: 73106f2cd49dd71c38858ac51bfca0e6324c2c6aeb41f4acfe22bf9007e26a6e
+      source: requirements/context-packs/user-stories/RCP-001-US-008.md
+    - path: tasks/T02/evidence/RCP-001-US-009.md
+      sha256: 4e7c9888f98e84d328b3cfa20c1be72dccd37e857f6db79e6d3f2e076acdfab5
+      source: requirements/context-packs/user-stories/RCP-001-US-009.md
+    - path: tasks/T02/evidence/RCP-001-US-010.md
+      sha256: be860b30c85a442149fb1837ce1e226f59e0c3a12e0533ac0d3cba0b70440bb5
+      source: requirements/context-packs/user-stories/RCP-001-US-010.md
+    - path: tasks/T02/evidence/RCP-001-US-011.md
+      sha256: 20bc92eacc741ccdaab855a8a036c1d863873103105e883486cc4476dbf182b6
+      source: requirements/context-packs/user-stories/RCP-001-US-011.md
+    - path: tasks/T02/evidence/RCP-001-US-012.md
+      sha256: b57af5d8ff7cbad38810c790a63e5d86c835a6886b8489c632de68ab03242bd0
+      source: requirements/context-packs/user-stories/RCP-001-US-012.md
+    - path: tasks/T02/evidence/RCP-001-US-013.md
+      sha256: 14b25f62799b8d2f7356297d667c26b59245063972b1b9eca0c7dad01222d996
+      source: requirements/context-packs/user-stories/RCP-001-US-013.md
+    - path: tasks/T02/evidence/RCP-001-US-014.md
+      sha256: 28640cc5e37f646d2c619ba934d426a0bfa3bc44b07d3c82370a5df203e6f3a2
+      source: requirements/context-packs/user-stories/RCP-001-US-014.md
+    - path: tasks/T02/evidence/RCP-001-EPC-001.md
+      sha256: 7fffddc610b646554acb19073f0c9d37d07ad40015057f51753777e651c2f162
+      source: requirements/context-packs/epics/RCP-001-EPC-001.md
+    - path: tasks/T02/evidence/RCP-001-EPC-002.md
+      sha256: 78580cf9132638d7892f92911fb475f63b0339be26f34dde67545a7492a1e230
+      source: requirements/context-packs/epics/RCP-001-EPC-002.md
+    - path: tasks/T02/evidence/RCP-001-EPC-003.md
+      sha256: 7a0341a86cab4cf8ee3b4e3b71a9c4d0fd85cf9dba53d3fbd21dc84ad3121711
+      source: requirements/context-packs/epics/RCP-001-EPC-003.md
+    - path: tasks/T02/evidence/RCP-001-EPC-004.md
+      sha256: 57020e75a6e6bddbbb28bb90b9e92aa1167d7887f91e23221790658a854b3112
+      source: requirements/context-packs/epics/RCP-001-EPC-004.md
+    - path: tasks/T02/evidence/RCP-001-US-001.md
+      sha256: 6fac390f97c198634fb78864a2bac31d77a8087d8f76753b02558d387ca9bd05
+      source: requirements/context-packs/user-stories/RCP-001-US-001.md
+    - path: tasks/T02/evidence/RCP-001-US-002.md
+      sha256: 38aa925c1dcde84c6f1766ba26bd7f528bab7fdc55e27e383a48275fd9f28a0a
+      source: requirements/context-packs/user-stories/RCP-001-US-002.md
+    - path: tasks/T02/evidence/RCP-001-US-003.md
+      sha256: 165d0a9ecb795639daa1771ef7bce30f788d0702ab76a4acfae94c4737b94453
+      source: requirements/context-packs/user-stories/RCP-001-US-003.md
+    - path: tasks/T02/evidence/RCP-001-US-004.md
+      sha256: 26436adf4f9299b07db4df05e01640d06f7d73ae70dae228b0c5b49f178f7e6e
+      source: requirements/context-packs/user-stories/RCP-001-US-004.md
+    - path: tasks/T02/evidence/RCP-001-US-005.md
+      sha256: 5e9f39d1902427f1d3f73b3c33b19e9e6b0c31250628ab1dd573af6a82e0e589
+      source: requirements/context-packs/user-stories/RCP-001-US-005.md
+    - path: tasks/T02/evidence/RCP-001-US-006.md
+      sha256: d8edc01573210561b805487d672ae0b6c838cc7d8723714cf9328278eab8a5d4
+      source: requirements/context-packs/user-stories/RCP-001-US-006.md
+    - path: tasks/T02/evidence/RCP-001-US-007.md
+      sha256: 3b4f13608778a86cd2a6cea1a045a633bd65395c9b1895746564dac91e1da400
+      source: requirements/context-packs/user-stories/RCP-001-US-007.md
+    - path: tasks/T02/evidence/RCP-001-US-008.md
+      sha256: 73106f2cd49dd71c38858ac51bfca0e6324c2c6aeb41f4acfe22bf9007e26a6e
+      source: requirements/context-packs/user-stories/RCP-001-US-008.md
+    - path: tasks/T02/evidence/RCP-001-US-009.md
+      sha256: 4e7c9888f98e84d328b3cfa20c1be72dccd37e857f6db79e6d3f2e076acdfab5
+      source: requirements/context-packs/user-stories/RCP-001-US-009.md
+    - path: tasks/T02/evidence/RCP-001-US-010.md
+      sha256: be860b30c85a442149fb1837ce1e226f59e0c3a12e0533ac0d3cba0b70440bb5
+      source: requirements/context-packs/user-stories/RCP-001-US-010.md
+    - path: tasks/T02/evidence/RCP-001-US-011.md
+      sha256: 20bc92eacc741ccdaab855a8a036c1d863873103105e883486cc4476dbf182b6
+      source: requirements/context-packs/user-stories/RCP-001-US-011.md
+    - path: tasks/T02/evidence/RCP-001-US-012.md
+      sha256: b57af5d8ff7cbad38810c790a63e5d86c835a6886b8489c632de68ab03242bd0
+      source: requirements/context-packs/user-stories/RCP-001-US-012.md
+    - path: tasks/T02/evidence/RCP-001-US-013.md
+      sha256: 14b25f62799b8d2f7356297d667c26b59245063972b1b9eca0c7dad01222d996
+      source: requirements/context-packs/user-stories/RCP-001-US-013.md
+    - path: tasks/T02/evidence/RCP-001-US-014.md
+      sha256: 28640cc5e37f646d2c619ba934d426a0bfa3bc44b07d3c82370a5df203e6f3a2
+      source: requirements/context-packs/user-stories/RCP-001-US-014.md
+    at_risk: null
+    updated_at: '2026-12-14T21:21:04-05:00'
+    first_started_at: '2026-12-14T21:21:02-05:00'
+    finished_at: '2026-12-14T21:21:04-05:00'
+    execution_count: 1
+    claude_session: fa54c0cc-50a8-46c5-b899-09af75188367
+    risk_accepted:
+      by: human:ilver
+      at: '2026-12-14T22:41:40-05:00'
+      reason: T01 revalidada (RCP 0.7.0, G1 aprobado); las historias US-001 a US-014
+        incorporan las decisiones
+      because: T01
+  T03:
+    status: DONE
+    execution_id: 33290b1044a54228be7cd6418b3d6af0
+    evidence:
+    - path: tasks/T03/evidence/revision-criterios-aceptacion-2026-12-14.md
+      sha256: bf521ce9cda09f227ad332959396841aef13dae3475fb76936b43fac501e2265
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/tasks/T03/evidence/revision-criterios-aceptacion-2026-12-14.md
+    - path: tasks/T03/evidence/revision-criterios-aceptacion-2026-12-14.md
+      sha256: bf521ce9cda09f227ad332959396841aef13dae3475fb76936b43fac501e2265
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/tasks/T03/evidence/revision-criterios-aceptacion-2026-12-14.md
+    at_risk: null
+    updated_at: '2026-12-14T22:48:32-05:00'
+    first_started_at: '2026-12-14T22:48:30-05:00'
+    finished_at: '2026-12-14T22:48:32-05:00'
+    execution_count: 1
+    claude_session: fa54c0cc-50a8-46c5-b899-09af75188367
+  T04:
+    status: DONE
+    execution_id: e8a4f88881504d6f9ade52e72d6ebc2c
+    evidence:
+    - path: tasks/T04/evidence/impacto-funcional-2026-12-14.md
+      sha256: 5e57a0735032a9026c934c7f6b6127a281203074e35f5d9bf45e78e5aac5bfa4
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/tasks/T04/evidence/impacto-funcional-2026-12-14.md
+    - path: tasks/T04/evidence/impacto-funcional-2026-12-14.md
+      sha256: 5e57a0735032a9026c934c7f6b6127a281203074e35f5d9bf45e78e5aac5bfa4
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/tasks/T04/evidence/impacto-funcional-2026-12-14.md
+    at_risk: null
+    updated_at: '2026-12-14T22:51:17-05:00'
+    first_started_at: '2026-12-14T22:50:48-05:00'
+    finished_at: '2026-12-14T22:51:17-05:00'
+    execution_count: 1
+    claude_session: fa54c0cc-50a8-46c5-b899-09af75188367
+  T05:
+    status: DONE
+    execution_id: 082f2026969f40f4ba3a7f7893c9c3b9
+    evidence:
+    - path: tasks/T05/evidence/traceability-matrix-2026-12-14.json
+      sha256: 62b6fb4b4c4afb5d37f9946b8c28f132f800d531c7f6544f570e8bf4a1c781bf
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/tasks/T05/evidence/traceability-matrix-2026-12-14.json
+    - path: tasks/T05/evidence/gate-report-2026-12-14.json
+      sha256: 3c2a9ee61e76a0ac03eed5cb1abcf33b31c62cebfd04b35c6506d7571cad0419
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/tasks/T05/evidence/gate-report-2026-12-14.json
+    - path: tasks/T05/evidence/DSP-001-webdav-mvp.md
+      sha256: 5ccdbb89d900482a67297fad61c70ecb146bea5e74b3b439872e9b0711207a2f
+      source: requirements/scope-packs/DSP-001-webdav-mvp.md
+    - path: tasks/T05/evidence/traceability-matrix-2026-12-14.json
+      sha256: 62b6fb4b4c4afb5d37f9946b8c28f132f800d531c7f6544f570e8bf4a1c781bf
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/tasks/T05/evidence/traceability-matrix-2026-12-14.json
+    - path: tasks/T05/evidence/gate-report-2026-12-14.json
+      sha256: 3c2a9ee61e76a0ac03eed5cb1abcf33b31c62cebfd04b35c6506d7571cad0419
+      source: .iap_kbm/requirements-engineering/runs/RUN-001/tasks/T05/evidence/gate-report-2026-12-14.json
+    - path: tasks/T05/evidence/DSP-001-webdav-mvp.md
+      sha256: 5ccdbb89d900482a67297fad61c70ecb146bea5e74b3b439872e9b0711207a2f
+      source: requirements/scope-packs/DSP-001-webdav-mvp.md
+    at_risk: null
+    updated_at: '2026-12-14T22:59:55-05:00'
+    first_started_at: '2026-12-14T22:58:35-05:00'
+    finished_at: '2026-12-14T22:59:55-05:00'
+    execution_count: 1
+    claude_session: 57c774df-4294-4dda-941c-d2d2f6653225
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-13T23:04:41-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-13T23:14:27-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-13T23:14:33-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: DONE
+  to: PENDING
+  at: '2026-12-14T20:10:27-05:00'
+  actor: human:ilver
+  reason: 'Relanzar T01: incorporar CNF-04, CNF-06 y CNF-08 y respuestas BOQ al RCP-001
+    (v0.2.0); retirar waived-upstream'
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T20:10:34-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T20:10:55-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T20:10:56-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: DONE
+  to: PENDING
+  at: '2026-12-14T20:15:55-05:00'
+  actor: human:ilver
+  reason: Aplicar decisión C-05 (A) al RCP v0.3.0
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T20:15:56-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T20:16:08-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T20:16:09-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T21:21:02-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T21:21:03-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T21:21:04-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: DONE
+  to: PENDING
+  at: '2026-12-14T21:35:49-05:00'
+  actor: human:ilver
+  reason: 'RCP 0.4.0: decisiones de cierre de preguntas (2026-12-14)'
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T21:35:49-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T21:35:51-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T21:35:52-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: DONE
+  to: PENDING
+  at: '2026-12-14T21:56:45-05:00'
+  actor: human:ilver
+  reason: 'RCP 0.5.0: decisiones PR-01 y PR-02 de US-001 (autenticación)'
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T21:56:48-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T21:56:50-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T21:56:52-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: DONE
+  to: PENDING
+  at: '2026-12-14T22:04:54-05:00'
+  actor: human:ilver
+  reason: 'RCP 0.6.0: decisiones de las historias US-002 a US-014'
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T22:04:55-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T22:04:56-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T22:04:57-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: DONE
+  to: PENDING
+  at: '2026-12-14T22:16:20-05:00'
+  actor: human:ilver
+  reason: 'RCP 0.7.0: PHI en fase 2 y resoluciones de US-011 a US-013'
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T22:16:21-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T22:16:22-05:00'
+  actor: process:run-core
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T22:16:22-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T22:48:30-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T22:48:31-05:00'
+  actor: process:run-core
+  reason: null
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T22:48:32-05:00'
+  actor: process:run-core
+  reason: null
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T22:50:48-05:00'
+  actor: process:run-core
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T22:51:16-05:00'
+  actor: process:run-core
+  reason: null
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T22:51:17-05:00'
+  actor: process:run-core
+  reason: null
+- task: T05
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-14T22:58:35-05:00'
+  actor: process:run-core
+  reason: null
+- task: T05
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-14T22:59:54-05:00'
+  actor: process:run-core
+  reason: null
+- task: T05
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-14T22:59:55-05:00'
+  actor: process:run-core
+  reason: null

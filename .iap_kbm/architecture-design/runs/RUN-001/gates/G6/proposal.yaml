@@ -1,0 +1,7 @@
+result: READY
+checks:
+- ADH CVWD-ADH-001 validado; omisiones G4 y G5 justificadas en G0; verificaciones
+  T-01, T-03 y T-06 marcadas como bloqueantes
+evidence_refs:
+- D:\02-PERSONAL\01-PROJECTS\44-test-marketplace-plugins\.iap_kbm\architecture-design\runs\RUN-001\gates\G6\evidence\g6-review.md
+recorded_at: '2026-12-13T22:32:43-05:00'

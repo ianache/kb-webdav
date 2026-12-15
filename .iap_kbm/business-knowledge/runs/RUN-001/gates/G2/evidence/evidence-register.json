@@ -1,0 +1,36 @@
+{
+  "run_id": "RUN-001",
+  "task": "T02",
+  "skill": "biz-stakeholder-capability-mapper",
+  "generated_at": "2026-12-13T23:55:00-05:00",
+  "deliverables": [
+    "business/stakeholders/STK-001-vp-producto.md",
+    "business/stakeholders/STK-002-cfo.md",
+    "business/stakeholders/STK-003-ciso.md",
+    "business/stakeholders/STK-004-product-manager.md",
+    "business/stakeholders/STK-005-lead-architect.md",
+    "business/stakeholders/STK-006-engineering-lead.md",
+    "business/stakeholders/STK-007-devops-lead.md",
+    "business/stakeholders/STK-008-support-manager.md",
+    "business/stakeholders/STK-009-alice-administradora.md",
+    "business/stakeholders/STK-010-bob-usuario-final.md",
+    "business/stakeholders/STK-011-carol-integradora-api.md",
+    "business/stakeholders/STK-012-oficial-cumplimiento.md",
+    "business/capabilities/BCAP-001-distribucion-documentos.md",
+    "business/capabilities/BCAP-002-integracion-api-clientes.md",
+    "business/capabilities/BCAP-003-auditoria-cumplimiento.md",
+    "business/capabilities/BCAP-004-operacion-infraestructura.md",
+    "business/capabilities/BCAP-005-gestion-comercial-empresarial.md",
+    "business/capabilities/BCAP-006-soporte-incidentes.md"
+  ],
+  "validation": {
+    "validate_okf": "OK (--publication) en 18 archivos",
+    "validate_pathmap": "valid=true en 18 archivos",
+    "blocking_markers": 0
+  },
+  "inferred_links": "Marcados como 'Vínculo inferido' en cada STK/BCAP: no respaldados explícitamente por fuentes",
+  "open_items": ["AS-IS de distribución, integración, auditoría, operación, comercial y soporte: no descritos en las fuentes"],
+  "readiness": "CONDITIONAL",
+  "readiness_reason": "Actores y capacidades con fuentes; procesos AS-IS mayoritariamente no documentados y varios vínculos inferidos",
+  "human_decision_required": true
+}

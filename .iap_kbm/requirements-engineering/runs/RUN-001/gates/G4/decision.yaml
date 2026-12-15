@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G4/evidence/validacion-G4-riesgo-casos-negativos-aceptado-2026-12-14.md
+  sha256: 6a146faabfcb71899dd20b2ba2cc9fcb7c05fe5d6997e6c5185649e401453764
+at: '2026-12-14T22:49:16-05:00'
+actor_authenticated_by_script: false

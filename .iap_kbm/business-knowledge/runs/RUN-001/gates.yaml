@@ -1,0 +1,528 @@
+G0:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Escenario greenfield y producto declarados; 8 fuentes raw_content con sha256
+      verificados
+    - Contradicciones con impacto de negocio declaradas (RTO/RPO, disponibilidad,
+      compatibilidad legado, fechas, retención)
+    - Owner provisional human:ilver a confirmar; aprobación humana pendiente
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/RUN-001/gates/G0/evidence/g0-scope-and-sources.md
+    recorded_at: '2026-12-13T23:25:18-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G0/evidence/g0-scope-and-sources.md
+      sha256: afcd48a4855d90a7f2719dc42e0e707fab33cc6a0b96935171bf219412a449b8
+    at: '2026-12-13T23:26:21-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - BCP-001 y BO-001 a BO-006 sin cambios de contenido en la revalidación
+    - BOQ-04 registrado
+    - 'Pendiente no bloqueante: lista PII del CISO (BR-011)'
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G1/evidence/validacion-G1-revalidacion-2026-12-14.md
+    recorded_at: '2026-12-14T22:28:54-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G1/evidence/validacion-G1-revalidacion-2026-12-14.md
+      sha256: 631829e097fb22efae71e8ee3ad6cfa6c5d9d6a39e3e086bad0dfd982bc72b4e
+    at: '2026-12-14T22:29:17-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/objectives/BO-001-reducir-costes-infraestructura.md
+    sha256: bab769a5ca61833392df745185c9cb694e485ea835adc13cdd21b778aadf8607
+  - path: business/objectives/BO-002-crecer-segmento-empresarial.md
+    sha256: e2df3f2f5ec55a43c0df4c9871439cfbf82e7f15a7d8103d7858cfa056df1b39
+  - path: business/objectives/BO-003-cumplimiento-regulatorio-soc2.md
+    sha256: 353c4cbcf842bb09baf1fdaf6e0d6eecfff609964db6df6d65e580d681e57a6b
+  - path: business/objectives/BO-004-sustituir-ftp-reducir-friccion.md
+    sha256: 22c1a8cc110c1043423f371bb1ca99ddb47caba15a32612e676abe9eb59e6f9d
+  - path: business/objectives/BO-005-lanzamiento-plazo-competitivo.md
+    sha256: ce176a6ceb370d42258d25fe9fac4cbe190f9f102e35f0ffe90af02b3ba0a001
+  - path: business/objectives/BO-006-retencion-satisfaccion.md
+    sha256: 583bc88597c55fb3e0f8b4f657b53b19edf915f64d6d9ee054d8789db2ed04e9
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-14T22:26:48-05:00'
+    reason: 'edición posterior a la aprobación: business/objectives/BO-001-reducir-costes-infraestructura.md,
+      business/objectives/BO-002-crecer-segmento-empresarial.md, business/objectives/BO-003-cumplimiento-regulatorio-soc2.md,
+      business/objectives/BO-004-sustituir-ftp-reducir-friccion.md, business/objectives/BO-005-lanzamiento-plazo-competitivo.md,
+      business/objectives/BO-006-retencion-satisfaccion.md'
+    demoted:
+    - business/objectives/BO-001-reducir-costes-infraestructura.md
+    - business/objectives/BO-002-crecer-segmento-empresarial.md
+    - business/objectives/BO-003-cumplimiento-regulatorio-soc2.md
+    - business/objectives/BO-004-sustituir-ftp-reducir-friccion.md
+    - business/objectives/BO-005-lanzamiento-plazo-competitivo.md
+    - business/objectives/BO-006-retencion-satisfaccion.md
+    - business/context-packs/BCP-001-webdav-document-management.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - BO-001..BO-006 validan OKF --publication
+        - BO-005 con objetivo de programa sin BCAP propia; capacidad asociada BCAP-001
+          pendiente de confirmar por VP de Producto
+        evidence_refs:
+        - .iap_kbm/business-knowledge/runs/RUN-001/gates/G1/evidence/validacion-G1-reapertura.md
+        recorded_at: '2026-12-14T00:46:48-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G1/evidence/validacion-G1-reapertura.md
+          sha256: a1a5f44ce15f6437ffb1c5eac865c9093e7b450ad0becf210641c1c23598c461
+        at: '2026-12-14T00:47:23-05:00'
+        actor_authenticated_by_script: false
+G2:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - STK-001 a STK-012 y BCAP-001 a BCAP-006 revisados
+    - Trazabilidad STK y BCAP hacia BO sin cambios
+    - 'Pendiente no bloqueante: lista PII del CISO (BR-011, en G4)'
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G2/evidence/validacion-G2-revalidacion-2026-12-14.md
+    recorded_at: '2026-12-14T22:29:41-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G2/evidence/validacion-G2-revalidacion-2026-12-14.md
+      sha256: 440e1788a94d827bb21b20a4834940dc594820c061e64420e1af629f1e4bf7b2
+    at: '2026-12-14T22:30:07-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/stakeholders/STK-001-vp-producto.md
+    sha256: c7c7242ca7c8c4e33d867f605213d6776e94a827c7d37c58e2d3edcc2311c520
+  - path: business/stakeholders/STK-002-cfo.md
+    sha256: 2c265c9e7dc0697986448412d2e4e25b112f0521b1e5bb5567bf81976eae43a1
+  - path: business/stakeholders/STK-003-ciso.md
+    sha256: d23e1982e51d4cf921e2ac38ffa0b16f370db38562e0ca052a343dc637798579
+  - path: business/stakeholders/STK-004-product-manager.md
+    sha256: cd33fed22a5159a71c1271d8657c0c25a65560e52272371beed64ef324ca9162
+  - path: business/stakeholders/STK-005-lead-architect.md
+    sha256: 29a7f0d6c1aa2bf46a375d5c85efce5e10975927a2f384b4ec09ec8fc8268b9a
+  - path: business/stakeholders/STK-006-engineering-lead.md
+    sha256: 88056c8bf42551f4de7d51c7f64a21dd2a4ef849f5438d5de2cc7a87bbc6f2c8
+  - path: business/stakeholders/STK-007-devops-lead.md
+    sha256: 92c73c04dc24c423dee1e4ea00a80e9499f865d9f10e03f7f5ece3c1edcfe5a9
+  - path: business/stakeholders/STK-008-support-manager.md
+    sha256: 894c75ef780a7d3bd17c30ba9320faf6a07469b1734ec15228ed95ca0a17c27c
+  - path: business/stakeholders/STK-009-alice-administradora.md
+    sha256: 599df88fa49c5ce4c9190498151e4ece3d3e5f7d7e78827813ffd6bf69c37e29
+  - path: business/stakeholders/STK-010-bob-usuario-final.md
+    sha256: 8791fd5a422eebd44f25022f6162ff11439adc564ead89edbecf12acc8cf7c11
+  - path: business/stakeholders/STK-011-carol-integradora-api.md
+    sha256: 1e178103f8d3d0d09111c7150b190756f8af5823e58975f06df37bcc08297a1a
+  - path: business/stakeholders/STK-012-oficial-cumplimiento.md
+    sha256: 5b6e32cb680e8f0530a30875460f6331058160f200efc430c8a71dfa66d50cd1
+  - path: business/capabilities/BCAP-001-distribucion-documentos.md
+    sha256: df8bc35057940087f83a15fc1f9ca2df6e840639162241e7a03a2bc580d072ad
+  - path: business/capabilities/BCAP-002-integracion-api-clientes.md
+    sha256: 73f53024ef69cb168ae6e74ff7b7fdeab8af1d4d43bdd00ca6e812cdbcfd5e0f
+  - path: business/capabilities/BCAP-003-auditoria-cumplimiento.md
+    sha256: e05b02753b5a1ac5ce3b4efefd5914a39ee42d4d18310a39d837f24e4ebd681f
+  - path: business/capabilities/BCAP-004-operacion-infraestructura.md
+    sha256: cccb6e447044840b13f2a4fa154be9a6dac3c1506c1d0fce06e0a3223bc756b7
+  - path: business/capabilities/BCAP-005-gestion-comercial-empresarial.md
+    sha256: 96ca409b1752ba7cd17009906acb0fc71bfe4d20e5f35f208e1b682443e2226e
+  - path: business/capabilities/BCAP-006-soporte-incidentes.md
+    sha256: bba900e977bcefbe12d1138f0370785e97487d5f8a35f891d13ef1ff9c339448
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-14T22:26:49-05:00'
+    reason: 'edición posterior a la aprobación: business/stakeholders/STK-001-vp-producto.md,
+      business/stakeholders/STK-002-cfo.md, business/stakeholders/STK-003-ciso.md,
+      business/stakeholders/STK-004-product-manager.md, business/stakeholders/STK-005-lead-architect.md,
+      business/stakeholders/STK-006-engineering-lead.md, business/stakeholders/STK-007-devops-lead.md,
+      business/stakeholders/STK-008-support-manager.md, business/stakeholders/STK-009-alice-administradora.md,
+      business/stakeholders/STK-010-bob-usuario-final.md, business/stakeholders/STK-011-carol-integradora-api.md,
+      business/stakeholders/STK-012-oficial-cumplimiento.md, business/capabilities/BCAP-001-distribucion-documentos.md,
+      business/capabilities/BCAP-002-integracion-api-clientes.md, business/capabilities/BCAP-003-auditoria-cumplimiento.md,
+      business/capabilities/BCAP-004-operacion-infraestructura.md, business/capabilities/BCAP-005-gestion-comercial-empresarial.md,
+      business/capabilities/BCAP-006-soporte-incidentes.md'
+    demoted:
+    - business/stakeholders/STK-001-vp-producto.md
+    - business/stakeholders/STK-002-cfo.md
+    - business/stakeholders/STK-003-ciso.md
+    - business/stakeholders/STK-004-product-manager.md
+    - business/stakeholders/STK-005-lead-architect.md
+    - business/stakeholders/STK-006-engineering-lead.md
+    - business/stakeholders/STK-007-devops-lead.md
+    - business/stakeholders/STK-008-support-manager.md
+    - business/stakeholders/STK-009-alice-administradora.md
+    - business/stakeholders/STK-010-bob-usuario-final.md
+    - business/stakeholders/STK-011-carol-integradora-api.md
+    - business/stakeholders/STK-012-oficial-cumplimiento.md
+    - business/capabilities/BCAP-001-distribucion-documentos.md
+    - business/capabilities/BCAP-002-integracion-api-clientes.md
+    - business/capabilities/BCAP-003-auditoria-cumplimiento.md
+    - business/capabilities/BCAP-004-operacion-infraestructura.md
+    - business/capabilities/BCAP-005-gestion-comercial-empresarial.md
+    - business/capabilities/BCAP-006-soporte-incidentes.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - STK-001..012 y BCAP-001..006 validan OKF --publication
+        - BCAP-002 con BR-018 (token, misma ACL) y BR-019 (límite de tasa; cifra pendiente
+          de confirmar)
+        - BCAP-006 con BR-008 (cuarentena, owner Support Manager)
+        evidence_refs:
+        - .iap_kbm/business-knowledge/runs/RUN-001/gates/G2/evidence/validacion-G2-reapertura.md
+        recorded_at: '2026-12-14T00:47:51-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G2/evidence/validacion-G2-reapertura.md
+          sha256: d22c21ec4f2559e6326a38596551c5ae74d82e976ad4f4f8beffa361936afa66
+        at: '2026-12-14T00:48:07-05:00'
+        actor_authenticated_by_script: false
+G3:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - TRM-001 a TRM-018 revisados
+    - TRM-012 y TRM-015 coherentes con los cambios de BR-007
+    - 'Pendiente no bloqueante: lista PII del CISO (BR-011, en G4)'
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G3/evidence/validacion-G3-revalidacion-2026-12-14.md
+    recorded_at: '2026-12-14T22:30:25-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G3/evidence/validacion-G3-revalidacion-2026-12-14.md
+      sha256: ad74dc0a0164324663c266bd8e60e00fe4d78c2f6679427a6fe3482b7b1b3227
+    at: '2026-12-14T22:33:16-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/terms/TRM-001-webdav.md
+    sha256: 971f587327996c03ea3eb913e31ae15585b2c1f5fe0cc0105f7a2b688ee92a09
+  - path: business/terms/TRM-002-ftp-legacy.md
+    sha256: 0cf2792815cdc4f026fcfb7876d8da856f85bf66b09d0c31f01bf40f3493ba2b
+  - path: business/terms/TRM-003-bloqueo.md
+    sha256: e9543471933f84a07c7f1349ebf631a752e0d6bfde90efcc7232c4bd84e08c0a
+  - path: business/terms/TRM-004-version.md
+    sha256: ad91a8d8e2dce5fc5b934b1009fe6aa7aaaf8e42e0987ac60dd9ee49efe3afde
+  - path: business/terms/TRM-005-namespace-cliente.md
+    sha256: adac2dfedd15fb0da564dbe118f2764335445f6566f14df4aa955532313f7797
+  - path: business/terms/TRM-006-backend-almacenamiento.md
+    sha256: 52087a95448d7cc3a9684f3df798be52cdaeb1cf0c3bc2651d8f92c052ffb277
+  - path: business/terms/TRM-007-auditoria.md
+    sha256: 71a61a6e044e0963df0d8dac911a5fe2d6dfc39c0bb3132b10584726a5f6880b
+  - path: business/terms/TRM-008-disponibilidad.md
+    sha256: 3c07c33210920e85281617be013d89b5e48efcac7c079046798e285cbb8da49a
+  - path: business/terms/TRM-009-rto.md
+    sha256: b8d2879f4f65b7e0ccdb53167d10c60a577a72093868e380332d2a42eef518ef
+  - path: business/terms/TRM-010-rpo.md
+    sha256: 8e0b8114c70ec2437bd30b99e182709f88debe00efeda902485dc791ea9d65b9
+  - path: business/terms/TRM-011-residencia-datos.md
+    sha256: 2bbdee4ee50cc59c164b046449cdac633cbea882bb6386b2d3c5e322d98d9413
+  - path: business/terms/TRM-012-datos-pii-phi.md
+    sha256: b62f8f864eaedcb660a61b1f73a1eb927ac64fb28cfadcea5d6f6fc31f9a3fff
+  - path: business/terms/TRM-013-cifrado-cliente.md
+    sha256: 11b5bcf92b4f5cad2d64c9ff13b77092743fea1919aa9d56cb53dee684b83a94
+  - path: business/terms/TRM-014-edicion-en-linea-wopi.md
+    sha256: 1eac6db6d149aecaab854cf8a647df6b337df4b05aea02d86e7e665bfdfe4353
+  - path: business/terms/TRM-015-cuota-almacenamiento.md
+    sha256: 12fb3a2b1d34d42a3fffc809b3e19edb77e093f693465639a003226c3a0554d7
+  - path: business/terms/TRM-016-cliente.md
+    sha256: b92467bc0239693d5a8d24c7eaf2f5b5458280ba15b7792d88d7476acbcac44f
+  - path: business/terms/TRM-017-documento.md
+    sha256: 93ee6533020ddc228d1879a30f34f1b85ad203e1efa8f3f059733f2c78761801
+  - path: business/terms/TRM-018-permiso.md
+    sha256: e2acbd2f0573b0d161514643c3ec6dc322d14d60aff5ba962ed198ac2c96a1d3
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-14T22:26:49-05:00'
+    reason: 'edición posterior a la aprobación: business/terms/TRM-001-webdav.md,
+      business/terms/TRM-002-ftp-legacy.md, business/terms/TRM-003-bloqueo.md, business/terms/TRM-004-version.md,
+      business/terms/TRM-005-namespace-cliente.md, business/terms/TRM-006-backend-almacenamiento.md,
+      business/terms/TRM-007-auditoria.md, business/terms/TRM-008-disponibilidad.md,
+      business/terms/TRM-009-rto.md, business/terms/TRM-010-rpo.md, business/terms/TRM-011-residencia-datos.md,
+      business/terms/TRM-012-datos-pii-phi.md, business/terms/TRM-013-cifrado-cliente.md,
+      business/terms/TRM-014-edicion-en-linea-wopi.md, business/terms/TRM-015-cuota-almacenamiento.md,
+      business/terms/TRM-016-cliente.md, business/terms/TRM-017-documento.md, business/terms/TRM-018-permiso.md'
+    demoted:
+    - business/terms/TRM-001-webdav.md
+    - business/terms/TRM-002-ftp-legacy.md
+    - business/terms/TRM-003-bloqueo.md
+    - business/terms/TRM-004-version.md
+    - business/terms/TRM-005-namespace-cliente.md
+    - business/terms/TRM-006-backend-almacenamiento.md
+    - business/terms/TRM-007-auditoria.md
+    - business/terms/TRM-008-disponibilidad.md
+    - business/terms/TRM-009-rto.md
+    - business/terms/TRM-010-rpo.md
+    - business/terms/TRM-011-residencia-datos.md
+    - business/terms/TRM-012-datos-pii-phi.md
+    - business/terms/TRM-013-cifrado-cliente.md
+    - business/terms/TRM-014-edicion-en-linea-wopi.md
+    - business/terms/TRM-015-cuota-almacenamiento.md
+    - business/terms/TRM-016-cliente.md
+    - business/terms/TRM-017-documento.md
+    - business/terms/TRM-018-permiso.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - 18 TRM + CTLG-TRM validan OKF (--publication), glossary check 0 errores,
+          validate_pathmap valid (CTLG 1:1, 18 documentos)
+        - Definiciones de CLIENTE, DOCUMENTO y PERMISO aprobadas por human:ilver (IM-Q1,
+          IM-Q5, IM-Q6)
+        - 'Owners asignados: human:ilver en los 18 términos'
+        - 'Riesgo aceptado: confirmar plazo legal de auditoría (C-04) y 20+ instancias
+          de backend (C-09) con Compliance y Lead Architect'
+        - 'WOPI: definición N1 de Microsoft Learn consultada por snippet de búsqueda'
+        evidence_refs:
+        - gates/G3/evidence/validacion-G3-reapertura.md
+        recorded_at: '2026-12-14T00:28:38-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G3/evidence/validacion-G3-reapertura.md
+          sha256: 5afc633b622ea28ce2ad2e16f9da5253ecc702ddef68388720acc133469ac2d6
+        at: '2026-12-14T00:31:28-05:00'
+        actor_authenticated_by_script: false
+G4:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - BR-001 a BR-019 revisados
+    - BR-007 (50 GB) y BR-019 (429) actualizados
+    - 'Riesgo aceptado por human:ilver: BR-011 sin lista PII del CISO'
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G4/evidence/validacion-G4-readiness-riesgo-aceptado-2026-12-14.md
+    recorded_at: '2026-12-14T22:34:55-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G4/evidence/validacion-G4-readiness-riesgo-aceptado-2026-12-14.md
+      sha256: 6af71bab273a7e6f7e01eb52d95ba8d6562e8902c8209c44263f46f74ec65127
+    at: '2026-12-14T22:35:10-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/rules/BR-001.md
+    sha256: 507f16b8f92ff1bbd8fcf84e79556b6fcbce376e8c33906deeb13deb9c8a2aed
+  - path: business/rules/BR-002.md
+    sha256: 941c960c2560f1de1d89638da8bc28f4406d2eb8b723c8505368abcc0676e62e
+  - path: business/rules/BR-003.md
+    sha256: 599b71407ab09baff74ff2fe6e4ae8b7ffbac3e952c38ce77cee9e851e966821
+  - path: business/rules/BR-004.md
+    sha256: 7f215eb1d32dba8e257f1693dac7a8bee9449a2176accf4a4e95dec3ce5e3c58
+  - path: business/rules/BR-005.md
+    sha256: 8def257093ffca52a70c71bff7251ab68154f757eea599d03f40536978ec3658
+  - path: business/rules/BR-006.md
+    sha256: f62c33f552ad0ff9d1be0a3c717c100d81df202ae7e75419735a77428cd7ac13
+  - path: business/rules/BR-007.md
+    sha256: dca9a644c002f75a12252946a4e55a7e6756bbeccc4ae2d790e45a11c5a92e40
+  - path: business/rules/BR-008.md
+    sha256: 12a5d829d0684a19d600f555396f221b1c0062efb5dffd41d43325cf92211f4e
+  - path: business/rules/BR-009.md
+    sha256: aeaa40230a1b6ac891ace047e3ed04a902ff1d043f4deb951d124ae993ead877
+  - path: business/rules/BR-010.md
+    sha256: 78ee6147d29bf35284e7e0689927baaa8e453b7828070bd133514ca1b3c78c2d
+  - path: business/rules/BR-011.md
+    sha256: 9c574e438946c5557e84d60dc1af2a4c9f75fec457c4ee0cc145e696e4e8a311
+  - path: business/rules/BR-012.md
+    sha256: 2ab02aca80d0ea884309263c1e11120c716d4f0fd9723b80fe14ad7f59be7cd1
+  - path: business/rules/BR-013.md
+    sha256: 12bf2206c1ef6253cb2ffa345c43cd86701caceb0e3073229b19732f8a99ce23
+  - path: business/rules/BR-014.md
+    sha256: 0b4feecbb40837d99d6826ecfd004f8abd9c0f06667f1193b5e59b251b6010a1
+  - path: business/rules/BR-015.md
+    sha256: f64efd413adb0297ddbef6b535c7c45187776dc6bb085d617d17c9ba4bb2ea58
+  - path: business/rules/BR-016.md
+    sha256: bd3bcd42ac1fcd24ecb9b056e16d5de1ffaf720508c5e0736830d1bcb325881f
+  - path: business/rules/BR-017.md
+    sha256: 2f26832202893477cb8e8070332d95c8ff1de66afd928586c04e39710a6d8657
+  - path: business/rules/BR-018.md
+    sha256: 0115b2ddffffffc5106b78f4b257a1978a59cd1bbd186266151d8ab32fe2c715
+  - path: business/rules/BR-019.md
+    sha256: 4b4a4971f197f8e30e65cd57f8576f5f8ccbb3ee0ca5e94d28306767895ad483
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-14T22:26:49-05:00'
+    reason: 'edición posterior a la aprobación: business/rules/BR-001.md, business/rules/BR-002.md,
+      business/rules/BR-003.md, business/rules/BR-004.md, business/rules/BR-005.md,
+      business/rules/BR-006.md, business/rules/BR-007.md, business/rules/BR-008.md,
+      business/rules/BR-009.md, business/rules/BR-010.md, business/rules/BR-011.md,
+      business/rules/BR-012.md, business/rules/BR-013.md, business/rules/BR-014.md,
+      business/rules/BR-015.md, business/rules/BR-016.md, business/rules/BR-017.md,
+      business/rules/BR-018.md, business/rules/BR-019.md'
+    demoted:
+    - business/rules/BR-001.md
+    - business/rules/BR-002.md
+    - business/rules/BR-003.md
+    - business/rules/BR-004.md
+    - business/rules/BR-005.md
+    - business/rules/BR-006.md
+    - business/rules/BR-007.md
+    - business/rules/BR-008.md
+    - business/rules/BR-009.md
+    - business/rules/BR-010.md
+    - business/rules/BR-011.md
+    - business/rules/BR-012.md
+    - business/rules/BR-013.md
+    - business/rules/BR-014.md
+    - business/rules/BR-015.md
+    - business/rules/BR-016.md
+    - business/rules/BR-017.md
+    - business/rules/BR-018.md
+    - business/rules/BR-019.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - '19 BR validan: rules.py check 0 errores; CTLG-BR 1:1 (19 documentos)'
+        - 'BR-003 reescrita: conservación permanente (CNF-04, human:ilver)'
+        - BR-018 (token, misma ACL) y BR-019 (límite de tasa; cifra pendiente de confirmar
+          por Product Manager)
+        - BR-008 asignada a BCAP-006; BR-002 con nota de fase
+        evidence_refs:
+        - .iap_kbm/business-knowledge/runs/RUN-001/gates/G4/evidence/validacion-G4-reapertura.md
+        recorded_at: '2026-12-14T00:49:33-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G4/evidence/validacion-G4-reapertura.md
+          sha256: fbbf414465df200db3d4a87298779d5c2d66690f892ea2b0385ca18411e9db42
+        at: '2026-12-14T00:49:55-05:00'
+        actor_authenticated_by_script: false
+G5:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - IMD-001 con BR-003 corregida y validado como OKF
+    - BSN-001 a BSN-005 coherentes con BR aprobadas en G4
+    - 'Pendiente no bloqueante: lista PII del CISO (BR-011, riesgo aceptado en G4)'
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G5/evidence/validacion-G5-revalidacion-2026-12-14.md
+    recorded_at: '2026-12-14T22:35:31-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G5/evidence/validacion-G5-revalidacion-2026-12-14.md
+      sha256: 1cf81518b9d620591a21a802350d265b5a760d3bf4e8a0efe8534b329f8fd7a9
+    at: '2026-12-14T22:36:33-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: business/information-model/IMD-001-servicio-webdav.md
+    sha256: 0729cb6193d4bd5c57918ec5d7c0d90568828a01ce13677d7cf727106fc4642b
+  - path: business/scenarios/BSN-001-edicion-con-bloqueo.md
+    sha256: 9c1007fa836e494c0909c2c9cbf061ac0d81e94c55d3ec88fd6e9cca68d353c6
+  - path: business/scenarios/BSN-002-cuarentena-checksum.md
+    sha256: da68a2840ce15c19965734699759c44d9941bb55676171702da47675f8f253d0
+  - path: business/scenarios/BSN-003-eliminacion-y-papelera.md
+    sha256: 37d0137f72c2459766bf194d9fb670a13deda6e2ac12b10086e69aa61c57d9d7
+  - path: business/scenarios/BSN-004-almacenamiento-regional.md
+    sha256: 191d43e474488108972879b3cc1bbc38716b821783d313138f4b604457b06385
+  - path: business/scenarios/BSN-005-edicion-office-wopi.md
+    sha256: 7ed1c63efbadfe5c2a13259d430ffe15b038775ae50a9d7f410da3dcf23c8e41
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-14T22:26:49-05:00'
+    reason: 'edición posterior a la aprobación: business/information-model/IMD-001-servicio-webdav.md,
+      business/scenarios/BSN-001-edicion-con-bloqueo.md, business/scenarios/BSN-002-cuarentena-checksum.md,
+      business/scenarios/BSN-003-eliminacion-y-papelera.md, business/scenarios/BSN-004-almacenamiento-regional.md,
+      business/scenarios/BSN-005-edicion-office-wopi.md'
+    demoted:
+    - business/information-model/IMD-001-servicio-webdav.md
+    - business/scenarios/BSN-001-edicion-con-bloqueo.md
+    - business/scenarios/BSN-002-cuarentena-checksum.md
+    - business/scenarios/BSN-003-eliminacion-y-papelera.md
+    - business/scenarios/BSN-004-almacenamiento-regional.md
+    - business/scenarios/BSN-005-edicion-office-wopi.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - 'IMD-001: check_model 0 errores; IM-Q1..Q6 resueltas (TRM-016..018 en IMD
+          §4)'
+        - 'BSN-001..BSN-005: check_scenario OK; BSN-002..005 nuevos (BR-008, BR-009,
+          BR-010, BR-014)'
+        - BR-012, BR-013 y BR-015 documentadas como exclusión en BCP §13
+        evidence_refs:
+        - .iap_kbm/business-knowledge/runs/RUN-001/gates/G5/evidence/validacion-G5-reaperturas.md
+        recorded_at: '2026-12-14T00:50:19-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G5/evidence/validacion-G5-reaperturas.md
+          sha256: 9736e7072d1ab3f3e5fc414a99b59bf8775c93984bc5dc31655c961a04001ec7
+        at: '2026-12-14T00:50:50-05:00'
+        actor_authenticated_by_script: false
+G6:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - 'check_pack.py: 0 errores, 0 avisos, 70 documentos'
+    - BCP-001 §12 y §13 actualizados con el estado tras el lote
+    - 'Riesgos aceptados por human:ilver: BO-005 sin BR propia, cifra de BR-019 pendiente,
+      CNF-04 compliance, advertencia OKF de BR'
+    evidence_refs:
+    - .iap_kbm/business-knowledge/runs/RUN-001/gates/G6/evidence/riesgos-aceptados-G6-lote.md
+    recorded_at: '2026-12-14T19:59:27-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G6/evidence/riesgos-aceptados-G6-lote.md
+      sha256: d7edef7f9a8d7db51db47305f2364ee46f2392c48c31974cd9b27e73cc816130
+    at: '2026-12-14T20:00:42-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+  risk_accepted:
+    by: human:ilver
+    at: '2026-12-14T22:37:00-05:00'
+    reason: G5 reaprobado sobre los cambios confirmados de business/; G6 ya aprobado,
+      el riesgo de G5 se acepta
+    because: G5
+  reopened:
+    by: human:ilver
+    at: '2026-12-14T19:58:41-05:00'
+    reason: 'Actualización de BCP-001 §12 y §13 tras el lote de cambios (2026-12-14):
+      cierre de huecos, decisiones CNF-04, CNF-06 y CNF-08, y exclusiones BR-012,
+      BR-013 y BR-015.'
+    demoted: []
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - 'check_pack.py: 0 errores, 0 avisos, 64 documentos'
+        - BCP-001 §12 con inventario, matriz BO→BCAP→BR→TRM→IMD y huecos
+        - Riesgos aceptados por human:ilver (7 riesgos listados en riesgos-aceptados-G6.md)
+        evidence_refs:
+        - .iap_kbm/business-knowledge/runs/RUN-001/gates/G6/evidence/riesgos-aceptados-G6.md
+        recorded_at: '2026-12-14T00:38:22-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G6/evidence/riesgos-aceptados-G6.md
+          sha256: 1cb15d4a73ea03ef01c2903ad8dd25c5fb8dc49a2828295c85edcc370414dd50
+        at: '2026-12-14T00:38:23-05:00'
+        actor_authenticated_by_script: false

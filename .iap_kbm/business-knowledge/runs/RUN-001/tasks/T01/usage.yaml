@@ -1,0 +1,24 @@
+task: T01
+session: fa54c0cc-50a8-46c5-b899-09af75188367
+started_at: '2026-12-13T23:27:04-05:00'
+finished_at: '2026-12-14T22:28:43-05:00'
+closed: true
+duration_seconds: 82899
+measured_at: '2026-12-14T22:28:43-05:00'
+source: claude-code-transcript
+usage:
+  input_tokens: 344
+  output_tokens: 229312
+  cache_creation_input_tokens: 477194
+  cache_read_input_tokens: 29457092
+  thinking_tokens: 86843
+  messages: 167
+  by_model:
+  - model: claude-haiku-5-5
+    effort: medium
+    input_tokens: 344
+    output_tokens: 229312
+    cache_creation_input_tokens: 477194
+    cache_read_input_tokens: 29457092
+    thinking_tokens: 86843
+    messages: 167

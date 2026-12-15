@@ -1,0 +1,16 @@
+task_id: T03
+execution_id: 8637bd09b3a94a6cafc6b917f0c7869c
+status: IN_REVIEW
+artifacts:
+- path: architecture/adrs/adr-001-consistencia-topologia-escritura.md
+  sha256: d98148230c95e48a2a0e7e1567c815a6104a9a867d11fd371762d881155f3f9b
+- path: architecture/adrs/adr-002-recuperacion-ante-desastres.md
+  sha256: 23be2ea07dd4fcc527434e129e50b22988849cee464e5a6ef43e4a29f1b110d2
+- path: architecture/adrs/adr-003-autenticacion-clientes-nativos.md
+  sha256: ade1c2d3793f480f86f3154f842bdf8599678ab02750c9a99d434535cecfeb88
+- path: architecture/adrs/adr-004-cifrado-contenido.md
+  sha256: 35d51e9084349d6dc84a74d41363578fd631413c536b6fe5d8fb0ca94fa66b53
+- path: architecture/adrs/adr-005-auditoria-escritura.md
+  sha256: 66dd18a4b15edd1ef44b8065778d8f093feec01e8b3273af18db32d9d6bcc724
+errors: []
+recorded_at: '2026-12-13T22:05:22-05:00'

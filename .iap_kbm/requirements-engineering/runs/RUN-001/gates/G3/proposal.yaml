@@ -1,0 +1,10 @@
+result: READY
+checks:
+- US-001 a US-014 y EPC-001 a EPC-004 validados (0 errores)
+- Preguntas de US-001 a US-014 resueltas
+- Riesgo de ADR-003, ADR-004 y ADR-005 en borrador aceptado por human:ilver
+- Riesgo de T02 aceptado por human:ilver
+- Riesgo de BR-011 aceptado en business-knowledge G4
+evidence_refs:
+- D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G3/evidence/validacion-G3-v4-riesgo-ADR-aceptado-2026-12-14.md
+recorded_at: '2026-12-14T22:46:49-05:00'

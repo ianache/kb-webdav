@@ -1,0 +1,8 @@
+result: READY
+checks:
+- STK-001 a STK-012 y BCAP-001 a BCAP-006 revisados
+- Trazabilidad STK y BCAP hacia BO sin cambios
+- 'Pendiente no bloqueante: lista PII del CISO (BR-011, en G4)'
+evidence_refs:
+- D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G2/evidence/validacion-G2-revalidacion-2026-12-14.md
+recorded_at: '2026-12-14T22:29:41-05:00'

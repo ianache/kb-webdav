@@ -1,0 +1,9 @@
+{
+  "run_id": "RUN-001", "task": "T05", "skill": "biz-information-model-designer",
+  "deliverables": ["business/information-model/IMD-001-servicio-webdav.md"],
+  "validation": {"check_model": "0 errores, 2 avisos (celdas de tabla)", "validate_okf": "OK", "validate_pathmap": "ver registro de ejecución"},
+  "open_questions": ["IM-Q1 CLIENTE sin término", "IM-Q2 coexistencia de bloqueos (riesgo G4)", "IM-Q3 herencia de permisos (riesgo G4)", "IM-Q4 ámbito de la cuota", "IM-Q5 DOCUMENTO sin término", "IM-Q6 PERMISO sin término"],
+  "readiness": "CONDITIONAL",
+  "readiness_reason": "Modelo completo con 0 errores de checker; tres términos sin glosario y dos preguntas de alta prioridad heredadas de G4",
+  "human_decision_required": true
+}

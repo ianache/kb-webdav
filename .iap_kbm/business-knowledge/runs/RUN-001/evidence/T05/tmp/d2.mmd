@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> ACTIVO_EXCLUSIVO : solicitud de bloqueo exclusivo
+    [*] --> ACTIVO_COMPARTIDO : solicitud de bloqueo compartido
+    ACTIVO_EXCLUSIVO --> [*] : liberación por el titular
+    ACTIVO_EXCLUSIVO --> EXPIRADO : pasan 24 horas
+    ACTIVO_COMPARTIDO --> EXPIRADO : pasan 24 horas
+    EXPIRADO --> [*] : cierre del bloqueo

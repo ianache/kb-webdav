@@ -1,0 +1,31 @@
+{
+  "producer": "architecture-context-and-evidence-designer",
+  "inputs": [
+    "raw_content/01-PROBLEM_STATEMENT.md",
+    "raw_content/02-REQUIREMENTS.md",
+    "raw_content/03-STAKEHOLDERS_CONTEXT.md",
+    "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+    "raw_content/05-USE_CASES_SCENARIOS.md",
+    "raw_content/06-ARCHITECTURE_VISION.md",
+    "raw_content/07-INTEGRATION_CONSIDERATIONS.md",
+    "raw_content/README.md",
+    ".iap_kbm/architecture-design/runs/RUN-001/gates/G0/evidence/g0-human-decision.md"
+  ],
+  "outputs": [
+    "architecture/context/acp-001-webdav-context.md",
+    "architecture/views/c4/c4-001-system-context.md"
+  ],
+  "sources": [
+    "raw_content/01-PROBLEM_STATEMENT.md",
+    "raw_content/02-REQUIREMENTS.md",
+    "raw_content/03-STAKEHOLDERS_CONTEXT.md",
+    "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+    "raw_content/05-USE_CASES_SCENARIOS.md",
+    "raw_content/06-ARCHITECTURE_VISION.md",
+    "raw_content/07-INTEGRATION_CONSIDERATIONS.md",
+    "raw_content/README.md"
+  ],
+  "open_questions": ["C-01", "C-02", "C-03", "C-04", "C-05", "C-06", "C-07", "C-08", "C-09", "C-10", "C-11", "C-12", "C-13", "C-14", "C-15", "C-16", "T-01..T-06 por verificar"],
+  "gate": "G1",
+  "status": "draft"
+}

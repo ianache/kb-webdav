@@ -1,0 +1,8 @@
+result: READY
+checks:
+- 14 historias con Given/When/Then correcto
+- 'Riesgo aceptado por human:ilver: casos negativos insuficientes en US-007, US-013,
+  US-004, US-008, US-010 y US-011'
+evidence_refs:
+- D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G4/evidence/validacion-G4-riesgo-casos-negativos-aceptado-2026-12-14.md
+recorded_at: '2026-12-14T22:49:16-05:00'

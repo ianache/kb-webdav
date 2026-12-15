@@ -1,0 +1,49 @@
+{
+  "run_id": "RUN-001",
+  "task": "T03",
+  "skill": "biz-glossary-curator",
+  "generated_at": "2026-12-13T23:55:00-05:00",
+  "deliverables": [
+    "business/terms/TRM-001-webdav.md",
+    "business/terms/TRM-002-ftp-legacy.md",
+    "business/terms/TRM-003-bloqueo.md",
+    "business/terms/TRM-004-version.md",
+    "business/terms/TRM-005-namespace-cliente.md",
+    "business/terms/TRM-006-backend-almacenamiento.md",
+    "business/terms/TRM-007-auditoria.md",
+    "business/terms/TRM-008-disponibilidad.md",
+    "business/terms/TRM-009-rto.md",
+    "business/terms/TRM-010-rpo.md",
+    "business/terms/TRM-011-residencia-datos.md",
+    "business/terms/TRM-012-datos-pii-phi.md",
+    "business/terms/TRM-013-cifrado-cliente.md",
+    "business/terms/TRM-014-edicion-en-linea-wopi.md",
+    "business/terms/TRM-015-cuota-almacenamiento.md",
+    "business/terms/CTLG-TRM.md"
+  ],
+  "validation": {
+    "glossary_check": "15 términos revisados, 0 errores (tras build)",
+    "validate_okf": "OK en 16 archivos (estándar)",
+    "validate_okf_publication": "OK en 16 archivos (--publication)",
+    "validate_pathmap": "valid=true; catálogo CTLG-TRM consistente 1:1 con 15 documentos"
+  },
+  "corrections_made": [
+    "generated.at con hora 24:00 / 24:05 (no ISO válido) reemplazado por 23:49 en términos y catálogo",
+    "TRM-014: definición de referencia de WOPI añadida con fuente N1 (Microsoft Learn, MS-WOPI 1.3 Overview) consultada 2026-12-13; solo se leyó el snippet de búsqueda, no la página completa"
+  ],
+  "open_items": [
+    "Responsable (owner) 'Por definir' en los 15 términos: requiere asignación humana",
+    "Contradicción C-04: plazo de conservación de auditoría 10 o 12 años (TRM-007)",
+    "Contradicción C-09: número de backends de almacenamiento, más de 20 frente a 5 (TRM-006)",
+    "Contradicción C-12: límite de objetos por namespace 1M frente a 1000M (TRM-005)",
+    "Contradicción C-05: cifrado en cliente frente a búsqueda, diff y compresión en servidor (TRM-012, TRM-013)",
+    "Contradicción C-08 / SRC-06: versiones por archivo, 100 frente a 5 en fase 1 (TRM-004)",
+    "Decisiones BOQ-10 (WOPI), BOQ-11 (99.95 %, RTO 15 min, RPO 5 min) citadas como decisión humana registrada en BCP-001 §10",
+    "TRM-015 cuota: definida solo por un caso límite; sin requisito funcional (vacío V-03)",
+    "TRM-002: coste de soporte no cuantificado (BOQ-05)"
+  ],
+  "inferred_links": "Ninguno: términos cubiertos por fuentes N2 del raw_content o decisiones humanas del BCP",
+  "readiness": "CONDITIONAL",
+  "readiness_reason": "15 términos con fuentes y definiciones trazables; owners sin asignar, cuatro contradicciones críticas sin resolver y una definición externa basada solo en snippet",
+  "human_decision_required": true
+}

@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G3/evidence/validacion-G3-v4-riesgo-ADR-aceptado-2026-12-14.md
+  sha256: 4828470b499aafc616cf8274d3f1b29ae94e967244e961e21efa29ed91641cc5
+at: '2026-12-14T22:47:32-05:00'
+actor_authenticated_by_script: false

@@ -1,0 +1,50 @@
+{
+  "producer": "architecture-decision-governor",
+  "inputs": [
+    "raw_content/02-REQUIREMENTS.md",
+    "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+    "raw_content/05-USE_CASES_SCENARIOS.md",
+    "raw_content/06-ARCHITECTURE_VISION.md",
+    "raw_content/07-INTEGRATION_CONSIDERATIONS.md",
+    "architecture/context/acp-001-webdav-context.md",
+    "architecture/asrs/asr-001-disponibilidad-recuperacion.md",
+    "architecture/asrs/asr-002-rendimiento-latencia.md",
+    "architecture/asrs/asr-003-seguridad-auditoria.md",
+    "architecture/asrs/asr-004-escalabilidad-concurrencia.md",
+    "architecture/solutions/dasp-001-solucion-webdav.md",
+    "architecture/views/c4/c4-002-contenedores-webdav.md",
+    "architecture/views/sequences/seq-001-escritura-webdav.md",
+    "architecture/views/sequences/seq-002-conmutacion-por-fallo.md",
+    ".iap_kbm/architecture-design/runs/RUN-001/gates/G2/evidence/g2-review.md"
+  ],
+  "outputs": [
+    "architecture/adrs/adr-001-consistencia-topologia-escritura.md",
+    "architecture/adrs/adr-002-recuperacion-ante-desastres.md",
+    "architecture/adrs/adr-003-autenticacion-clientes-nativos.md",
+    "architecture/adrs/adr-004-cifrado-contenido.md",
+    "architecture/adrs/adr-005-auditoria-escritura.md"
+  ],
+  "sources": [
+    "raw_content/02-REQUIREMENTS.md",
+    "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+    "raw_content/05-USE_CASES_SCENARIOS.md",
+    "raw_content/06-ARCHITECTURE_VISION.md",
+    "raw_content/07-INTEGRATION_CONSIDERATIONS.md"
+  ],
+  "open_questions": [
+    "C-02 RTO/RPO (ADR-002)",
+    "C-04 SLA 99.95 % o 99.9 % (ADR-002)",
+    "C-06 retención de auditoría (ADR-005)",
+    "C-09 cifrado en cliente (ADR-004)",
+    "C-10 residencia y borrado GDPR (ADR-001, ADR-004)",
+    "C-11 topología de escritura (ADR-001)",
+    "C-12 rechazo si no se audita (ADR-005)",
+    "C-13 revocación frente a caché de credenciales (ADR-003)",
+    "T-01 SSO en clientes nativos (ADR-003, por verificar)",
+    "T-06 U2F reemplazado por WebAuthn (ADR-003, por verificar)",
+    "D-02 y D-03 (lenguaje y orquestación) ratificación pendiente",
+    "Visual de ADR no renderizado con mmdc (no ejecutado)"
+  ],
+  "gate": "G3",
+  "status": "draft"
+}

@@ -1,0 +1,7 @@
+result: READY
+checks:
+- Escenario greenfield y alcance definidos; 8 fuentes raw_content con sha256; contradicciones
+  heredadas declaradas; dependencia de business-knowledge declarada
+evidence_refs:
+- D:\02-PERSONAL\01-PROJECTS\44-test-marketplace-plugins\.iap_kbm\requirements-engineering\runs\RUN-001\gates\G0\evidence\g0-scope-and-sources.md
+recorded_at: '2026-12-13T23:02:01-05:00'

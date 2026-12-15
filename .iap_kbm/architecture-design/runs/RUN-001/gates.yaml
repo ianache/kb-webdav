@@ -1,0 +1,150 @@
+G0:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - 8 fuentes registradas en scope con sha256; plan y rutas pathmap 1.3.0 verificados;
+      contradicciones y decisiones pendientes declaradas
+    evidence_refs:
+    - .iap_kbm/architecture-design/runs/RUN-001/gates/G0/evidence/g0-scope-and-plan.md
+    recorded_at: '2026-12-13T18:36:43-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G0/evidence/g0-human-decision.md
+      sha256: 6a419e332fd386e336e0bf052837a64ceea18636ea00bf1058d55ea13d69483c
+    at: '2026-12-13T18:37:46-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal: null
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G1/evidence/g1-review.md
+      sha256: 2e6ddd52b7ce49c1862c6f1177383c46a99cc014f73a0f2903317ef755fc9f28
+    at: '2026-12-13T21:47:57-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: human:ilver
+    at: '2026-12-13T21:47:44-05:00'
+    reason: Corregir codificacion de la justificacion del waiver CA-04.3 y completar
+      el registro del evento de aprobacion (aprobacion anterior interrumpida por bloqueo
+      de events.jsonl)
+    demoted: []
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - ACP y C4 pasan validate_okf y validate_pathmap; contradicciones y preguntas
+          abiertas declaradas; requiere excepcion CA-04.3 para aprobar
+        evidence_refs:
+        - .iap_kbm/architecture-design/runs/RUN-001/gates/G1/evidence/g1-review.md
+        recorded_at: '2026-12-13T18:40:22-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G1/evidence/g1-review.md
+          sha256: 2e6ddd52b7ce49c1862c6f1177383c46a99cc014f73a0f2903317ef755fc9f28
+        at: '2026-12-13T21:47:00-05:00'
+        actor_authenticated_by_script: false
+  waiver:
+    type: upstream
+    justification: Línea base aguas arriba (requirements-engineering / business-knowledge)
+      omitida en G0 para greenfield; el ACP se aprueba como contexto provisional hasta
+      cerrar dicha línea base.
+    by: human:ilver
+    at: '2026-12-13T21:47:57-05:00'
+    artifacts:
+    - path: architecture/context/acp-001-webdav-context.md
+      sha256: 20210320b43c43b56ea8f188f0e8cbbd0375f475a67b5e884fa59bcbcbf1c496
+G2:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Marcadores de pendiente sustituidos por UNKNOWN (decisiones abiertas visibles);
+      validate_okf y validate_pathmap PASS; x-condition waived-upstream en todos
+    evidence_refs:
+    - D:\02-PERSONAL\01-PROJECTS\44-test-marketplace-plugins\.iap_kbm\architecture-design\runs\RUN-001\gates\G2\evidence\g2-review.md
+    recorded_at: '2026-12-13T21:59:33-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G2/evidence/g2-review.md
+      sha256: 4821706400325ba9c3cbc8e8b3cbff666ece6a237af3802ded9651f17f28e8c1
+    at: '2026-12-13T21:59:34-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+  waiver:
+    type: upstream
+    justification: Línea base aguas arriba (requirements-engineering / business-knowledge)
+      omitida en G0 para greenfield; los entregables de G2 se aprueban como contexto
+      provisional hasta cerrar dicha línea base (excepción CA-04.3 vigente desde G1).
+    by: human:ilver
+    at: '2026-12-13T21:59:34-05:00'
+    artifacts:
+    - path: architecture/asrs/asr-001-disponibilidad-recuperacion.md
+      sha256: 048c5e0d8bd5e898f0142ccd0ba988c1d53b33cfb6c13a71f1acfa357320484e
+    - path: architecture/asrs/asr-002-rendimiento-latencia.md
+      sha256: 831109c0902ba945416150aa04770ea382c30a634be507271b8fc86fd98fb17f
+    - path: architecture/asrs/asr-003-seguridad-auditoria.md
+      sha256: 161ec827754ad9dfd75d7426df4f429fb4f5636f5a58be34c109c5ff9f75b3ba
+    - path: architecture/asrs/asr-004-escalabilidad-concurrencia.md
+      sha256: 23711e67f2ecb578df2834cd02a81b00d935a7894c71c118489f00e6e010efb4
+G3:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - ADR-001 a 005 validados; marcadores de bloqueo retirados; render mmdc y T-01..T-06
+      pendientes
+    evidence_refs:
+    - D:\02-PERSONAL\01-PROJECTS\44-test-marketplace-plugins\.iap_kbm\architecture-design\runs\RUN-001\gates\G3\evidence\g3-review.md
+    recorded_at: '2026-12-13T22:13:56-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G3/evidence/g3-review.md
+      sha256: cee32a904b66037c5d065b583d138cb49108ed09c8476d3df0cada9ec48daba6
+    at: '2026-12-13T22:13:57-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+  waiver:
+    type: upstream
+    justification: Línea base aguas arriba (requirements-engineering / business-knowledge)
+      omitida en G0 para greenfield; los ADR de G3 se aprueban como contexto provisional
+      hasta cerrar dicha línea base (excepción CA-04.3 vigente desde G1).
+    by: human:ilver
+    at: '2026-12-13T22:13:57-05:00'
+    artifacts:
+    - path: architecture/adrs/adr-001-consistencia-topologia-escritura.md
+      sha256: 3859cdfd06715c33055f682e14bd435c06ef25fbfa1242638080e6674384fe00
+    - path: architecture/adrs/adr-002-recuperacion-ante-desastres.md
+      sha256: 33d2c079284dcde780b990f40a7f158f93539870df20c6b956752476c20033bf
+    - path: architecture/adrs/adr-003-autenticacion-clientes-nativos.md
+      sha256: 62d54ec250e633f551e21f7e5091544220c1e4011944e6fcba927e02a25785dd
+    - path: architecture/adrs/adr-004-cifrado-contenido.md
+      sha256: 5df28aeafa1a3a680f4b7d80b410edde570bcf74c087e78774d42bdefec444a7
+    - path: architecture/adrs/adr-005-auditoria-escritura.md
+      sha256: 24cacd6f426d0937d898108f0a5ba7cac0788d51c707846878be68340dbc22da
+G6:
+  status: PROPOSED
+  proposal:
+    result: READY
+    checks:
+    - ADH CVWD-ADH-001 validado; omisiones G4 y G5 justificadas en G0; verificaciones
+      T-01, T-03 y T-06 marcadas como bloqueantes
+    evidence_refs:
+    - D:\02-PERSONAL\01-PROJECTS\44-test-marketplace-plugins\.iap_kbm\architecture-design\runs\RUN-001\gates\G6\evidence\g6-review.md
+    recorded_at: '2026-12-13T22:32:43-05:00'
+  decision: null
+  artifacts: []
+  at_risk: null

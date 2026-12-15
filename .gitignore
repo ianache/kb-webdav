@@ -1,0 +1,87 @@
+# Binaries and builds
+/bin/
+/build/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+*.o
+*.a
+*.out
+/tmp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Dependencies
+vendor/
+go.sum.bak
+node_modules/
+
+# Testing
+coverage.out
+coverage.html
+*.test
+
+# Logs
+*.log
+logs/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Database
+*.sql
+database.db
+*.bak
+
+# Credentials and secrets
+*.key
+*.pem
+*.pfx
+.minio-credentials
+credentials.json
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Project specific
+.cvwd/
+backup_*.sql
+
+# Git
+.git/
+
+# IDE settings that should be local
+.vscode/settings.json
+.idea/
+*.sublime-workspace
+
+# Node (for future web UI)
+frontend/node_modules/
+frontend/dist/
+frontend/build/

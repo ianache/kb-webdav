@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G2/evidence/riesgos-aceptados-G6-lote.md
+  sha256: d7edef7f9a8d7db51db47305f2364ee46f2392c48c31974cd9b27e73cc816130
+at: '2026-12-14T21:11:49-05:00'
+actor_authenticated_by_script: false

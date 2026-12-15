@@ -1,0 +1,192 @@
+schema_version: 1.0.0
+tasks:
+  T01:
+    status: DONE
+    execution_id: 34c602eaaf924e80aae9520742a25bf8
+    evidence:
+    - path: tasks/T01/evidence/output-manifest.json
+      sha256: bd0f241bb6e4d7a3a64d2f7caa080ae679591ee19c8d9a303229518a3515969d
+      source: .iap_kbm/architecture-design/runs/RUN-001/tasks/T01/evidence/output-manifest.json
+    - path: tasks/T01/evidence/output-manifest.json
+      sha256: bd0f241bb6e4d7a3a64d2f7caa080ae679591ee19c8d9a303229518a3515969d
+      source: .iap_kbm/architecture-design/runs/RUN-001/tasks/T01/evidence/output-manifest.json
+    at_risk: null
+    updated_at: '2026-12-13T18:40:21-05:00'
+    first_started_at: '2026-12-13T18:37:55-05:00'
+    finished_at: '2026-12-13T18:40:21-05:00'
+    execution_count: 1
+    claude_session: 0860f40a-ea0e-4d58-804f-dd9bb189e3e9
+  T02:
+    status: DONE
+    execution_id: f6659773f8444628b64efa7d9617d250
+    evidence:
+    - path: tasks/T02/evidence/output-manifest.json
+      sha256: 0242c16c995ada3e5711935daddc75736271c801db3ae2f7c09958ea8244f442
+      source: .iap_kbm/architecture-design/runs/RUN-001/tasks/T02/evidence/output-manifest.json
+    at_risk: null
+    updated_at: '2026-12-13T21:53:25-05:00'
+    first_started_at: '2026-12-13T21:48:31-05:00'
+    finished_at: '2026-12-13T21:53:25-05:00'
+    execution_count: 1
+    claude_session: 2fe7a179-7947-4dff-80f1-612ca83c7739
+  T03:
+    status: DONE
+    execution_id: 8637bd09b3a94a6cafc6b917f0c7869c
+    evidence:
+    - path: tasks/T03/evidence/output-manifest.json
+      sha256: 9e93791cb8dc9841dab8bb05f0c7cfa6aca4e852d9b7820df4a8565eec0a2b7b
+      source: .iap_kbm/architecture-design/runs/RUN-001/tasks/T03/evidence/output-manifest.json
+    at_risk: null
+    updated_at: '2026-12-13T22:05:23-05:00'
+    first_started_at: '2026-12-13T22:02:53-05:00'
+    finished_at: '2026-12-13T22:05:23-05:00'
+    execution_count: 1
+    claude_session: 2fe7a179-7947-4dff-80f1-612ca83c7739
+  T04:
+    status: DONE
+    execution_id: 6aac69e9d8a44d5b94878d5c81d69b7c
+    evidence:
+    - path: tasks/T04/evidence/output-manifest.json
+      sha256: 4b44db0983396a3f583099e1a5b91c1a9154e05d2342debfc0ef181a7ce574de
+      source: .iap_kbm/architecture-design/runs/RUN-001/tasks/T04/evidence/output-manifest.json
+    at_risk: null
+    updated_at: '2026-12-13T22:32:27-05:00'
+    first_started_at: '2026-12-13T22:30:51-05:00'
+    finished_at: '2026-12-13T22:32:27-05:00'
+    execution_count: 1
+    claude_session: 2fe7a179-7947-4dff-80f1-612ca83c7739
+history:
+- task: T01
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-13T18:37:55-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-13T18:40:19-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T01
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-13T18:40:21-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T02
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-13T21:48:31-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T02
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-13T21:53:25-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T02
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-13T21:53:25-05:00'
+  actor: process:claude-code
+  reason: Entregables T02 validados (validate_okf, validate.py, validate_pathmap PASS);
+    pendiente revisión humana de G2
+- task: T03
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-13T22:02:53-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T03
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-13T22:05:22-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T03
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-13T22:05:23-05:00'
+  actor: process:claude-code
+  reason: 5 ADR propuestos validados (validate.py, validate_okf, validate_pathmap
+    PASS); decisiones pendientes de G3
+- task: T04
+  from: PENDING
+  to: IN_PROGRESS
+  at: '2026-12-13T22:30:51-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T04
+  from: IN_PROGRESS
+  to: IN_REVIEW
+  at: '2026-12-13T22:32:26-05:00'
+  actor: process:claude-code
+  reason: null
+- task: T04
+  from: IN_REVIEW
+  to: DONE
+  at: '2026-12-13T22:32:27-05:00'
+  actor: process:claude-code
+  reason: ADH CVWD-ADH-001 validado (validate.py de la skill, validate_okf, validate_pathmap
+    PASS); pendiente revisión humana de G6
+waivers:
+- type: upstream
+  justification: Línea base aguas arriba (requirements-engineering / business-knowledge)
+    omitida en G0 para greenfield; el ACP se aprueba como contexto provisional hasta
+    cerrar dicha línea base.
+  by: human:ilver
+  at: '2026-12-13T21:47:00-05:00'
+  artifacts:
+  - path: architecture/context/acp-001-webdav-context.md
+    sha256: 20210320b43c43b56ea8f188f0e8cbbd0375f475a67b5e884fa59bcbcbf1c496
+  gate: G1
+  transaction_id: 54ffd3c69fb84436a43f6143fd56f9a6
+- type: upstream
+  justification: Línea base aguas arriba (requirements-engineering / business-knowledge)
+    omitida en G0 para greenfield; el ACP se aprueba como contexto provisional hasta
+    cerrar dicha línea base.
+  by: human:ilver
+  at: '2026-12-13T21:47:57-05:00'
+  artifacts:
+  - path: architecture/context/acp-001-webdav-context.md
+    sha256: 20210320b43c43b56ea8f188f0e8cbbd0375f475a67b5e884fa59bcbcbf1c496
+  gate: G1
+  transaction_id: 05d9f43469c9497b949749c716ab9880
+- type: upstream
+  justification: Línea base aguas arriba (requirements-engineering / business-knowledge)
+    omitida en G0 para greenfield; los entregables de G2 se aprueban como contexto
+    provisional hasta cerrar dicha línea base (excepción CA-04.3 vigente desde G1).
+  by: human:ilver
+  at: '2026-12-13T21:59:34-05:00'
+  artifacts:
+  - path: architecture/asrs/asr-001-disponibilidad-recuperacion.md
+    sha256: 048c5e0d8bd5e898f0142ccd0ba988c1d53b33cfb6c13a71f1acfa357320484e
+  - path: architecture/asrs/asr-002-rendimiento-latencia.md
+    sha256: 831109c0902ba945416150aa04770ea382c30a634be507271b8fc86fd98fb17f
+  - path: architecture/asrs/asr-003-seguridad-auditoria.md
+    sha256: 161ec827754ad9dfd75d7426df4f429fb4f5636f5a58be34c109c5ff9f75b3ba
+  - path: architecture/asrs/asr-004-escalabilidad-concurrencia.md
+    sha256: 23711e67f2ecb578df2834cd02a81b00d935a7894c71c118489f00e6e010efb4
+  gate: G2
+  transaction_id: 1d08cbd42f18415487254a507f776ced
+- type: upstream
+  justification: Línea base aguas arriba (requirements-engineering / business-knowledge)
+    omitida en G0 para greenfield; los ADR de G3 se aprueban como contexto provisional
+    hasta cerrar dicha línea base (excepción CA-04.3 vigente desde G1).
+  by: human:ilver
+  at: '2026-12-13T22:13:57-05:00'
+  artifacts:
+  - path: architecture/adrs/adr-001-consistencia-topologia-escritura.md
+    sha256: 3859cdfd06715c33055f682e14bd435c06ef25fbfa1242638080e6674384fe00
+  - path: architecture/adrs/adr-002-recuperacion-ante-desastres.md
+    sha256: 33d2c079284dcde780b990f40a7f158f93539870df20c6b956752476c20033bf
+  - path: architecture/adrs/adr-003-autenticacion-clientes-nativos.md
+    sha256: 62d54ec250e633f551e21f7e5091544220c1e4011944e6fcba927e02a25785dd
+  - path: architecture/adrs/adr-004-cifrado-contenido.md
+    sha256: 5df28aeafa1a3a680f4b7d80b410edde570bcf74c087e78774d42bdefec444a7
+  - path: architecture/adrs/adr-005-auditoria-escritura.md
+    sha256: 24cacd6f426d0937d898108f0a5ba7cac0788d51c707846878be68340dbc22da
+  gate: G3
+  transaction_id: 495f33d98108445b87c43daa1a21acc1

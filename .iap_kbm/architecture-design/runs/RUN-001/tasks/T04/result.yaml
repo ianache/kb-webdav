@@ -1,0 +1,8 @@
+task_id: T04
+execution_id: 6aac69e9d8a44d5b94878d5c81d69b7c
+status: IN_REVIEW
+artifacts:
+- path: architecture/handoffs/adh-001-handoff-desarrollo-webdav.md
+  sha256: 2913e733b9191e25a594a5b23f5077f9fe79f8cf6ce4abdacc909019505833d6
+errors: []
+recorded_at: '2026-12-13T22:32:26-05:00'

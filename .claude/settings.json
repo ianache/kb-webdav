@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude-artifacts__publish_version",
+      "Bash(cd d:\\\\\\\\02-PERSONAL\\\\\\\\01-PROJECTS\\\\\\\\44-test-marketplace-plugins)"
+    ]
+  }
+}

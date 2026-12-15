@@ -1,0 +1,194 @@
+G0:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Escenario greenfield y alcance definidos; 8 fuentes raw_content con sha256;
+      contradicciones heredadas declaradas; dependencia de business-knowledge declarada
+    evidence_refs:
+    - D:\02-PERSONAL\01-PROJECTS\44-test-marketplace-plugins\.iap_kbm\requirements-engineering\runs\RUN-001\gates\G0\evidence\g0-scope-and-sources.md
+    recorded_at: '2026-12-13T23:02:01-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G0/evidence/g0-scope-and-sources.md
+      sha256: 49c0c09ba61751d622a4eb0124ae29165db7e8c6e840d972816a2f6d6af2b0f2
+    at: '2026-12-13T23:02:26-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G1:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - RCP 0.7.0 validado con validate_okf.py
+    - Contradicciones críticas resueltas
+    - PHI en fase 2 y resoluciones de US-011 a US-013 incorporadas
+    - Pendientes no bloqueantes registrados (ASR-003 HIPAA, CISO, IMD-001, BR-007,
+      BR-019, ADR-003, ADR-005, CLAUDE.md)
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G1/evidence/validacion-G1-v0.7.0.md
+    recorded_at: '2026-12-14T22:16:23-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G1/evidence/RCP-001-webdav-document-management.md
+      sha256: e37f83e09df5edd64fb69dba924df1aaf1183fcca1071be2ee1bbb15f7ec6a02
+    at: '2026-12-14T22:16:56-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/context-packs/RCP-001-webdav-document-management.md
+    sha256: 44aa35e053d63b7ed3e817a9bfce949aff0f1189a01dc02b13c2d0f221d49fc0
+  at_risk: null
+  risk_accepted: null
+  reopened:
+    by: process:okf-drift
+    at: '2026-12-14T22:16:09-05:00'
+    reason: 'edición posterior a la aprobación: requirements/context-packs/RCP-001-webdav-document-management.md'
+    demoted:
+    - requirements/context-packs/RCP-001-webdav-document-management.md
+    previous:
+      proposal:
+        result: READY
+        checks:
+        - RCP 0.6.0 validado con validate_okf.py
+        - Contradicciones críticas resueltas
+        - Decisiones de US-001 a US-014 incorporadas
+        - Pendientes no bloqueantes registrados (US-012 PR-02, US-013 PR-01, BR-007,
+          BR-019, IMD-001, ADR-003, ADR-005, CLAUDE.md)
+        evidence_refs:
+        - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G1/evidence/validacion-G1-v0.6.0.md
+        recorded_at: '2026-12-14T22:05:06-05:00'
+      decision:
+        actor: human:ilver
+        evidence:
+          path: gates/G1/evidence/RCP-001-webdav-document-management.md
+          sha256: e37f83e09df5edd64fb69dba924df1aaf1183fcca1071be2ee1bbb15f7ec6a02
+        at: '2026-12-14T22:07:06-05:00'
+        actor_authenticated_by_script: false
+G2:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - business-knowledge RUN-001 G0–G6 aprobados por human:ilver (G6 aprobado 2026-12-14T20:00:42-05:00)
+    - 'Línea base: BCP-001, BO-001..006, STK-001..012, BCAP-001..006, BR-001..019,
+      IMD-001, BSN-001..005, TRM-001..018, CTLG-TRM'
+    - 'Riesgos aceptados heredados: BO-005 sin BR propia; cifra de BR-019 pendiente;
+      CNF-04 compliance; advertencia OKF de BR'
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G6/evidence/riesgos-aceptados-G6-lote.md
+    recorded_at: '2026-12-14T20:12:20-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G2/evidence/riesgos-aceptados-G6-lote.md
+      sha256: d7edef7f9a8d7db51db47305f2364ee46f2392c48c31974cd9b27e73cc816130
+    at: '2026-12-14T21:11:49-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+  risk_accepted:
+    by: human:ilver
+    at: '2026-12-14T22:24:35-05:00'
+    reason: G1 reaprobado sobre RCP 0.7.0; la línea base de business-knowledge no
+      cambia el alcance de G2
+    because: G1
+G3:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - US-001 a US-014 y EPC-001 a EPC-004 validados (0 errores)
+    - Preguntas de US-001 a US-014 resueltas
+    - Riesgo de ADR-003, ADR-004 y ADR-005 en borrador aceptado por human:ilver
+    - Riesgo de T02 aceptado por human:ilver
+    - Riesgo de BR-011 aceptado en business-knowledge G4
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G3/evidence/validacion-G3-v4-riesgo-ADR-aceptado-2026-12-14.md
+    recorded_at: '2026-12-14T22:46:49-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G3/evidence/validacion-G3-v4-riesgo-ADR-aceptado-2026-12-14.md
+      sha256: 4828470b499aafc616cf8274d3f1b29ae94e967244e961e21efa29ed91641cc5
+    at: '2026-12-14T22:47:32-05:00'
+    actor_authenticated_by_script: false
+  artifacts:
+  - path: requirements/context-packs/user-stories/RCP-001-US-001.md
+    sha256: 701ba83389642eb7943de4e9c6e627a2529dd8363304c2655c3c1b66367e1d3f
+  - path: requirements/context-packs/user-stories/RCP-001-US-002.md
+    sha256: 520375de75f003f3336085ed8bc48f2fc936983b188223c08eaffebb16cdf69a
+  - path: requirements/context-packs/user-stories/RCP-001-US-003.md
+    sha256: 32ec0a5c898667cd89e13ba55519ea240988cdc1beb37fbd3648b0b29f4ed2a5
+  - path: requirements/context-packs/user-stories/RCP-001-US-004.md
+    sha256: 379ad55270954d0c3288fc3eff0d6fc99dbedd4eaebb6ce24846ea619972a795
+  - path: requirements/context-packs/user-stories/RCP-001-US-005.md
+    sha256: 6c732cbe7fc1de92eb9c3606a4556f814cdabf96a703626315ee748e5bbeaba3
+  - path: requirements/context-packs/user-stories/RCP-001-US-006.md
+    sha256: 9d246edfe0f0c814ca8d66d5745385b73ce5a7b2a734c654f961712689ba06c6
+  - path: requirements/context-packs/user-stories/RCP-001-US-007.md
+    sha256: fd12bc8182184491394356b2fb481dfd682d698402606601874954d7bd61c035
+  - path: requirements/context-packs/user-stories/RCP-001-US-008.md
+    sha256: 1123e1b48d238128b5441cf5f789787c2e46fb41e982a3ea78e765545e221917
+  - path: requirements/context-packs/user-stories/RCP-001-US-009.md
+    sha256: 7c3a82e8a1298b8b17e6b08b4f51cd21a95f15a1f3d0dda8f150d743b9761ffe
+  - path: requirements/context-packs/user-stories/RCP-001-US-010.md
+    sha256: 1d9fcecd3090f55b3a8030a1e5795ed4b995e430c51c6f888c708ef2e032e7ff
+  - path: requirements/context-packs/user-stories/RCP-001-US-011.md
+    sha256: f54f48ba8bfec490eb2e9a9ab105a7cb90da9f1591ff14cd021a9aa3499b0a6c
+  - path: requirements/context-packs/user-stories/RCP-001-US-012.md
+    sha256: 6d23dd27c9c39524e71014fe3647c2801f9cc0cef630cb3f1da2e3c00a419cb9
+  - path: requirements/context-packs/user-stories/RCP-001-US-013.md
+    sha256: cd7533cfdb526a000df92dd24a0b9e311caa4197a46333d05a306c4f3ef25c3b
+  - path: requirements/context-packs/user-stories/RCP-001-US-014.md
+    sha256: b6ab3285ec593f6ccaeabb30e2fd9058f5a184cd9317e49d0eab0e0c81263764
+  - path: requirements/context-packs/epics/RCP-001-EPC-002.md
+    sha256: 90f11f3f48244a34efd0cd4672ed3cea3b649396e0b9dae9ee02ef740fbcd8ab
+  at_risk: null
+G4:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - 14 historias con Given/When/Then correcto
+    - 'Riesgo aceptado por human:ilver: casos negativos insuficientes en US-007, US-013,
+      US-004, US-008, US-010 y US-011'
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G4/evidence/validacion-G4-riesgo-casos-negativos-aceptado-2026-12-14.md
+    recorded_at: '2026-12-14T22:49:16-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G4/evidence/validacion-G4-riesgo-casos-negativos-aceptado-2026-12-14.md
+      sha256: 6a146faabfcb71899dd20b2ba2cc9fcb7c05fe5d6997e6c5185649e401453764
+    at: '2026-12-14T22:49:16-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G5:
+  status: APPROVED
+  proposal:
+    result: READY
+    checks:
+    - Superficies de cambio de US-001 a US-014 identificadas
+    - 'Riesgo aceptado por human:ilver: lista PII del CISO y casos negativos pendientes'
+    evidence_refs:
+    - D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G5/evidence/validacion-G5-riesgo-huecos-aceptado-2026-12-14.md
+    recorded_at: '2026-12-14T22:52:40-05:00'
+  decision:
+    actor: human:ilver
+    evidence:
+      path: gates/G5/evidence/validacion-G5-riesgo-huecos-aceptado-2026-12-14.md
+      sha256: ac8232cf9d09da9d450943919fc174f8081400f8d846e4dac5b1660d6ee02fcf
+    at: '2026-12-14T22:52:41-05:00'
+    actor_authenticated_by_script: false
+  artifacts: []
+  at_risk: null
+G6:
+  status: PENDING
+  proposal: null
+  decision: null
+  artifacts: []
+  at_risk: null

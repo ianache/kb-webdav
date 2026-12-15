@@ -1,0 +1,9 @@
+result: READY
+checks:
+- 'check_pack.py: 0 errores, 0 avisos, 70 documentos'
+- BCP-001 §12 y §13 actualizados con el estado tras el lote
+- 'Riesgos aceptados por human:ilver: BO-005 sin BR propia, cifra de BR-019 pendiente,
+  CNF-04 compliance, advertencia OKF de BR'
+evidence_refs:
+- .iap_kbm/business-knowledge/runs/RUN-001/gates/G6/evidence/riesgos-aceptados-G6-lote.md
+recorded_at: '2026-12-14T19:59:27-05:00'

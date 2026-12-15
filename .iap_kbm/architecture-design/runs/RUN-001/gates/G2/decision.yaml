@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G2/evidence/g2-review.md
+  sha256: 4821706400325ba9c3cbc8e8b3cbff666ece6a237af3802ded9651f17f28e8c1
+at: '2026-12-13T21:59:34-05:00'
+actor_authenticated_by_script: false

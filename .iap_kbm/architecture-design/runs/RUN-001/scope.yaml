@@ -1,0 +1,13 @@
+schema_version: '2.0'
+scenario: greenfield
+sources:
+- raw_content/01-PROBLEM_STATEMENT.md
+- raw_content/02-REQUIREMENTS.md
+- raw_content/03-STAKEHOLDERS_CONTEXT.md
+- raw_content/04-ARCHITECTURAL_CONSTRAINTS.md
+- raw_content/05-USE_CASES_SCENARIOS.md
+- raw_content/06-ARCHITECTURE_VISION.md
+- raw_content/07-INTEGRATION_CONSIDERATIONS.md
+- raw_content/README.md
+adr_refs: []
+missing_sources: []

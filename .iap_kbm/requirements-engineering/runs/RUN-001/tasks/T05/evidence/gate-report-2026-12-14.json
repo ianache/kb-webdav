@@ -1,0 +1,28 @@
+{
+ "gate": "G6",
+ "readiness": "READY",
+ "approved": false,
+ "proposed_by": "process:run-core (T05)",
+ "checks": {
+  "us_ids_check": "14 US y 4 EPC, 0 errores, 0 avisos",
+  "us_body": "14 US, 0 errores, 75 avisos",
+  "validate_okf": "RCP, 14 US, 4 EPC y DSP-001: OK",
+  "validate_pathmap": "DSP y US: rutas y type conformes",
+  "dependency_order_acyclic": true
+ },
+ "accepted_risks_inherited": [
+  "G1 RCP C-05 resuelta (0.3.0)",
+  "G3 ADR-003..005 borrador (human:ilver)",
+  "G4 casos negativos US-004/007/008/010/011/013 (human:ilver)",
+  "G5 lista PII BR-011 (human:ilver)",
+  "business-knowledge: BR-007 y BR-019 pendientes de nueva aprobación"
+ ],
+ "open_questions": [
+  "DSP-Q1 prioridad",
+  "DSP-Q2 validación PO",
+  "DSP-Q7 accesibilidad V-12",
+  "DSP-Q8 estado de EPC-001/003/004 (draft)"
+ ],
+ "blocking": [],
+ "approval": "pendiente: approve-gate --actor human:<id>"
+}

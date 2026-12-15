@@ -1,0 +1,96 @@
+schema_version: 1.0.0
+run_id: RUN-001
+revision: 0
+scenario: greenfield
+tasks:
+- id: T01
+  skill: architecture-context-and-evidence-designer
+  depends_on: []
+  requires_gates:
+  - G0
+  gate: G1
+  optional: false
+  outputs:
+  - type: ACP
+    path: architecture/context/
+  - type: C4
+    path: architecture/views/c4/
+- id: T02
+  skill: architecture-asr-and-solution-designer
+  depends_on:
+  - T01
+  requires_gates:
+  - G1
+  gate: G2
+  optional: false
+  outputs:
+  - type: ASR
+    path: architecture/asrs/
+  - type: DASP
+    path: architecture/solutions/
+  - type: C4
+    path: architecture/views/c4/
+  - type: SEQ
+    path: architecture/views/sequences/
+- id: T03
+  skill: architecture-decision-governor
+  depends_on:
+  - T02
+  requires_gates:
+  - G2
+  gate: G3
+  optional: false
+  outputs:
+  - type: ADR
+    path: architecture/adrs/
+- id: T04
+  skill: architecture-development-handoff
+  depends_on:
+  - T03
+  requires_gates:
+  - G3
+  gate: G6
+  optional: false
+  outputs:
+  - type: ADH
+    path: architecture/handoffs/
+  - type: DASP
+    path: architecture/solutions/
+  - type: C4
+    path: architecture/views/c4/
+  - type: SEQ
+    path: architecture/views/sequences/
+gates:
+- id: G0
+  title: G0
+  after: []
+  requires: []
+  proposal: optional
+- id: G1
+  title: G1
+  after:
+  - T01
+  requires:
+  - G0
+  proposal: optional
+- id: G2
+  title: G2
+  after:
+  - T02
+  requires:
+  - G1
+  proposal: optional
+- id: G3
+  title: G3
+  after:
+  - T03
+  requires:
+  - G2
+  proposal: optional
+- id: G6
+  title: G6
+  after:
+  - T04
+  requires:
+  - G3
+  proposal: optional

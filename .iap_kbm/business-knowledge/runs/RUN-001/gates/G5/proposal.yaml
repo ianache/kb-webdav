@@ -1,0 +1,8 @@
+result: READY
+checks:
+- IMD-001 con BR-003 corregida y validado como OKF
+- BSN-001 a BSN-005 coherentes con BR aprobadas en G4
+- 'Pendiente no bloqueante: lista PII del CISO (BR-011, riesgo aceptado en G4)'
+evidence_refs:
+- D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/business-knowledge/runs/RUN-001/gates/G5/evidence/validacion-G5-revalidacion-2026-12-14.md
+recorded_at: '2026-12-14T22:35:31-05:00'

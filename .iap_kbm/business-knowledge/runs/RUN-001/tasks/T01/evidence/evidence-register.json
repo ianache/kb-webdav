@@ -1,0 +1,25 @@
+{
+  "run_id": "RUN-001",
+  "task": "T01",
+  "skill": "biz-context-objectives-analyst",
+  "generated_at": "2026-12-13T23:35:00-05:00",
+  "deliverables": [
+    "business/context-packs/BCP-001-webdav-document-management.md",
+    "business/objectives/BO-001-reducir-costes-infraestructura.md",
+    "business/objectives/BO-002-crecer-segmento-empresarial.md",
+    "business/objectives/BO-003-cumplimiento-regulatorio-soc2.md",
+    "business/objectives/BO-004-sustituir-ftp-reducir-friccion.md",
+    "business/objectives/BO-005-lanzamiento-plazo-competitivo.md",
+    "business/objectives/BO-006-retencion-satisfaccion.md"
+  ],
+  "validation": {
+    "validate_okf": "OK (estándar y --publication) para BCP-001 y BO-001..BO-006",
+    "validate_pathmap": "valid=true para todos los archivos"
+  },
+  "sources_used": ["SRC-01", "SRC-02", "SRC-03", "SRC-04", "SRC-05", "SRC-06", "SRC-07", "SRC-08"],
+  "conflicts": ["CNF-01", "CNF-02", "CNF-03", "CNF-04", "CNF-05", "CNF-06", "CNF-07", "CNF-08"],
+  "open_questions": {"total": 11, "blocking": ["BOQ-09", "BOQ-10", "BOQ-11"]},
+  "readiness": "CONDITIONAL",
+  "readiness_reason": "READY_WITH_OPEN_QUESTIONS: tres bloqueantes abiertos (compatibilidad legada, mecanismo Office, disponibilidad/RTO/RPO) y metas sin línea base",
+  "human_decision_required": true
+}

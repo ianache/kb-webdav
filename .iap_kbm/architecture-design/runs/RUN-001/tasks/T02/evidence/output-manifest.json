@@ -1,0 +1,57 @@
+{
+  "producer": "architecture-asr-and-solution-designer",
+  "inputs": [
+    "raw_content/01-PROBLEM_STATEMENT.md",
+    "raw_content/02-REQUIREMENTS.md",
+    "raw_content/03-STAKEHOLDERS_CONTEXT.md",
+    "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+    "raw_content/05-USE_CASES_SCENARIOS.md",
+    "raw_content/06-ARCHITECTURE_VISION.md",
+    "raw_content/07-INTEGRATION_CONSIDERATIONS.md",
+    "raw_content/README.md",
+    "architecture/context/acp-001-webdav-context.md",
+    "architecture/views/c4/c4-001-system-context.md",
+    ".iap_kbm/architecture-design/runs/RUN-001/gates/G1/evidence/g1-review.md"
+  ],
+  "outputs": [
+    "architecture/asrs/asr-001-disponibilidad-recuperacion.md",
+    "architecture/asrs/asr-002-rendimiento-latencia.md",
+    "architecture/asrs/asr-003-seguridad-auditoria.md",
+    "architecture/asrs/asr-004-escalabilidad-concurrencia.md",
+    "architecture/solutions/dasp-001-solucion-webdav.md",
+    "architecture/views/c4/c4-002-contenedores-webdav.md",
+    "architecture/views/sequences/seq-001-escritura-webdav.md",
+    "architecture/views/sequences/seq-002-conmutacion-por-fallo.md"
+  ],
+  "sources": [
+    "raw_content/01-PROBLEM_STATEMENT.md",
+    "raw_content/02-REQUIREMENTS.md",
+    "raw_content/03-STAKEHOLDERS_CONTEXT.md",
+    "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+    "raw_content/05-USE_CASES_SCENARIOS.md",
+    "raw_content/06-ARCHITECTURE_VISION.md",
+    "raw_content/07-INTEGRATION_CONSIDERATIONS.md",
+    "raw_content/README.md"
+  ],
+  "open_questions": [
+    "C-02 RTO/RPO",
+    "C-03 transferencia de 100 MB en 2 s (inalcanzable)",
+    "C-04 99.95 % o 99.9 %",
+    "C-05 límites de tasa",
+    "C-06 retención de auditoría 10 o 12 años",
+    "C-07 techo de usuarios y archivos",
+    "C-08 percentil y operaciones de latencia",
+    "C-09 cifrado en cliente",
+    "C-10 residencia frente a replicación y borrado GDPR",
+    "C-11 activo-activo o región de origen",
+    "C-12 rechazo si no se puede auditar",
+    "C-13 revocación frente a caché de credenciales",
+    "C-14 backends adicionales",
+    "T-01 a T-06 por verificar",
+    "Decisiones D-01 a D-09 del ACP pendientes de G3",
+    "Relación S-01 a X-04 (sistemas heredados) sin definir",
+    "Tecnologías de contenedores C4-002 pendientes de G3"
+  ],
+  "gate": "G2",
+  "status": "draft"
+}

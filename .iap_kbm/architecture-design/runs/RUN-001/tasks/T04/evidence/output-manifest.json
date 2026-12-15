@@ -1,0 +1,47 @@
+{
+  "producer": "architecture-development-handoff",
+  "inputs": [
+    "architecture/context/acp-001-webdav-context.md",
+    "architecture/views/c4/c4-001-system-context.md",
+    "architecture/asrs/asr-001-disponibilidad-recuperacion.md",
+    "architecture/asrs/asr-002-rendimiento-latencia.md",
+    "architecture/asrs/asr-003-seguridad-auditoria.md",
+    "architecture/asrs/asr-004-escalabilidad-concurrencia.md",
+    "architecture/solutions/dasp-001-solucion-webdav.md",
+    "architecture/views/c4/c4-002-contenedores-webdav.md",
+    "architecture/views/sequences/seq-001-escritura-webdav.md",
+    "architecture/views/sequences/seq-002-conmutacion-por-fallo.md",
+    "architecture/adrs/adr-001-consistencia-topologia-escritura.md",
+    "architecture/adrs/adr-002-recuperacion-ante-desastres.md",
+    "architecture/adrs/adr-003-autenticacion-clientes-nativos.md",
+    "architecture/adrs/adr-004-cifrado-contenido.md",
+    "architecture/adrs/adr-005-auditoria-escritura.md",
+    ".iap_kbm/architecture-design/runs/RUN-001/gates/G3/evidence/g3-review.md"
+  ],
+  "outputs": [
+    "architecture/handoffs/adh-001-handoff-desarrollo-webdav.md"
+  ],
+  "sources": [
+    "raw_content/02-REQUIREMENTS.md",
+    "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+    "raw_content/05-USE_CASES_SCENARIOS.md",
+    "raw_content/06-ARCHITECTURE_VISION.md",
+    "raw_content/07-INTEGRATION_CONSIDERATIONS.md"
+  ],
+  "open_questions": [
+    "T-01 y T-06 verificación obligatoria antes de implementar D-C",
+    "T-03 cargas reanudables y cola de bloqueos",
+    "T-02 límite de descarga del cliente de Windows",
+    "T-04 WOPI fuera de WebDAV",
+    "T-05 versiones de software fuera de soporte",
+    "C-04 SLA 99.95 % o 99.9 %",
+    "C-06 retención de auditoría",
+    "C-09 cifrado en cliente",
+    "C-10 datos personales y borrado GDPR",
+    "C-13 revocación frente a caché de credenciales",
+    "D-02 y D-03 sin ADR propio",
+    "Relación S-01 a X-04 sin definir"
+  ],
+  "gate": "G6",
+  "status": "draft"
+}

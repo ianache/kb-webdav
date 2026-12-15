@@ -1,0 +1,24 @@
+task: T01
+session: 0860f40a-ea0e-4d58-804f-dd9bb189e3e9
+started_at: '2026-12-13T18:37:55-05:00'
+finished_at: '2026-12-13T18:40:21-05:00'
+closed: true
+duration_seconds: 146
+measured_at: '2026-12-13T18:40:21-05:00'
+source: claude-code-transcript
+usage:
+  input_tokens: 16
+  output_tokens: 15445
+  cache_creation_input_tokens: 31668
+  cache_read_input_tokens: 833647
+  thinking_tokens: 3503
+  messages: 7
+  by_model:
+  - model: claude-sonnet-5-5
+    effort: medium
+    input_tokens: 16
+    output_tokens: 15445
+    cache_creation_input_tokens: 31668
+    cache_read_input_tokens: 833647
+    thinking_tokens: 3503
+    messages: 7

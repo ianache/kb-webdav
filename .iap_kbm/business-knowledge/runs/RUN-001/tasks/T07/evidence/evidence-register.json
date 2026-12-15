@@ -1,0 +1,9 @@
+{
+  "run_id": "RUN-001", "task": "T07", "skill": "biz-scenario-modeler",
+  "deliverables": ["business/scenarios/BSN-001-edicion-con-bloqueo.md"],
+  "validation": {"check_scenario": "OK", "validate_okf": "OK"},
+  "open_questions": ["BSN-Q1 coexistencia de bloqueos", "BSN-Q2 versión a eliminar al superar el límite"],
+  "readiness": "CONDITIONAL",
+  "readiness_reason": "Recorrido completo con reglas aprobadas en G4; Permiso sin término en glosario; dos preguntas no bloqueantes",
+  "human_decision_required": true
+}

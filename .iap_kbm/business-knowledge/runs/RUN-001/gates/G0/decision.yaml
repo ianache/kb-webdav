@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G0/evidence/g0-scope-and-sources.md
+  sha256: afcd48a4855d90a7f2719dc42e0e707fab33cc6a0b96935171bf219412a449b8
+at: '2026-12-13T23:26:21-05:00'
+actor_authenticated_by_script: false

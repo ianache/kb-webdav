@@ -1,0 +1,7 @@
+result: READY
+checks:
+- 8 fuentes registradas en scope con sha256; plan y rutas pathmap 1.3.0 verificados;
+  contradicciones y decisiones pendientes declaradas
+evidence_refs:
+- .iap_kbm/architecture-design/runs/RUN-001/gates/G0/evidence/g0-scope-and-plan.md
+recorded_at: '2026-12-13T18:36:43-05:00'

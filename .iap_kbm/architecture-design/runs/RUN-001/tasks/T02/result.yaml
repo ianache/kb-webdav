@@ -1,0 +1,22 @@
+task_id: T02
+execution_id: f6659773f8444628b64efa7d9617d250
+status: IN_REVIEW
+artifacts:
+- path: architecture/asrs/asr-001-disponibilidad-recuperacion.md
+  sha256: e51616e378b5794002d34693b4d567b33e7261686649c6123a5d8e57d083e873
+- path: architecture/asrs/asr-002-rendimiento-latencia.md
+  sha256: f5cc7e3c943474a71eaa775d723b64219ff9895b69f795cf1eca441886155a38
+- path: architecture/asrs/asr-003-seguridad-auditoria.md
+  sha256: 0ac2fbf981f5aba31363e5e034c2242c3c4407f054a45452790b0dc2d7ffcac8
+- path: architecture/asrs/asr-004-escalabilidad-concurrencia.md
+  sha256: 422e9d7f45e874b0df80392bbcfbb4f87d80b29258d23d421115dd4721c99b2f
+- path: architecture/solutions/dasp-001-solucion-webdav.md
+  sha256: dffabc6c2c265e139e2fba9a161fdaafdd601c865df5ca215efc1053001789fa
+- path: architecture/views/c4/c4-002-contenedores-webdav.md
+  sha256: 181f9328ddee563f378c7e0be73de02bf0f275a817738b288dd5fb435ad18714
+- path: architecture/views/sequences/seq-001-escritura-webdav.md
+  sha256: a508b521a154abf7b7691166714b3328ad040dd1426b37b33b08991111bfbd2d
+- path: architecture/views/sequences/seq-002-conmutacion-por-fallo.md
+  sha256: 797797a47e225e5c419b7e2fde4a8610a489d1c8474d2b46ed802c9697541577
+errors: []
+recorded_at: '2026-12-13T21:53:25-05:00'

@@ -1,0 +1,9 @@
+result: READY
+checks:
+- Escenario greenfield y producto declarados; 8 fuentes raw_content con sha256 verificados
+- Contradicciones con impacto de negocio declaradas (RTO/RPO, disponibilidad, compatibilidad
+  legado, fechas, retención)
+- Owner provisional human:ilver a confirmar; aprobación humana pendiente
+evidence_refs:
+- .iap_kbm/business-knowledge/runs/RUN-001/gates/G0/evidence/g0-scope-and-sources.md
+recorded_at: '2026-12-13T23:25:18-05:00'

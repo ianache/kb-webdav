@@ -1,0 +1,7 @@
+result: READY
+checks:
+- Marcadores de pendiente sustituidos por UNKNOWN (decisiones abiertas visibles);
+  validate_okf y validate_pathmap PASS; x-condition waived-upstream en todos
+evidence_refs:
+- D:\02-PERSONAL\01-PROJECTS\44-test-marketplace-plugins\.iap_kbm\architecture-design\runs\RUN-001\gates\G2\evidence\g2-review.md
+recorded_at: '2026-12-13T21:59:33-05:00'

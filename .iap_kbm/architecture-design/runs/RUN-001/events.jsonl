@@ -1,0 +1,33 @@
+{"run": "RUN-001", "init": true, "at": "2026-12-13T18:35:40-05:00"}
+{"scope_updated": true, "at": "2026-12-13T18:36:07-05:00"}
+{"gate": "G4", "omission_justified": true, "at": "2026-12-13T18:36:08-05:00"}
+{"gate": "G5", "omission_justified": true, "at": "2026-12-13T18:36:09-05:00"}
+{"gate": "G0", "proposed": "READY", "at": "2026-12-13T18:36:44-05:00"}
+{"gate": "G0", "approved_by": "human:ilver", "approval_at": "2026-12-13T18:37:46-05:00", "at": "2026-12-13T18:37:46-05:00", "transaction_id": "40ba16f06c324418813a9d5396380a80"}
+{"task": "T01", "to": "IN_PROGRESS", "at": "2026-12-13T18:37:55-05:00"}
+{"task": "T01", "to": "IN_REVIEW", "at": "2026-12-13T18:40:19-05:00"}
+{"task": "T01", "to": "DONE", "at": "2026-12-13T18:40:21-05:00"}
+{"gate": "G1", "proposed": "READY", "at": "2026-12-13T18:40:23-05:00"}
+{"gate": "G1", "approved_by": "human:ilver", "approval_at": "2026-12-13T21:47:00-05:00", "at": "2026-12-13T21:47:07-05:00", "transaction_id": "54ffd3c69fb84436a43f6143fd56f9a6", "waived_upstream": "Línea base aguas arriba (requirements-engineering / business-knowledge) omitida en G0 para greenfield; el ACP se aprueba como contexto provisional hasta cerrar dicha línea base."}
+{"gate": "G1", "reopened_by": "human:ilver", "at": "2026-12-13T21:47:44-05:00"}
+{"gate": "G1", "approved_by": "human:ilver", "approval_at": "2026-12-13T21:47:57-05:00", "at": "2026-12-13T21:47:57-05:00", "transaction_id": "05d9f43469c9497b949749c716ab9880", "waived_upstream": "Línea base aguas arriba (requirements-engineering / business-knowledge) omitida en G0 para greenfield; el ACP se aprueba como contexto provisional hasta cerrar dicha línea base."}
+{"task": "T02", "to": "IN_PROGRESS", "at": "2026-12-13T21:48:31-05:00"}
+{"task": "T02", "to": "IN_REVIEW", "at": "2026-12-13T21:53:25-05:00"}
+{"task": "T02", "to": "DONE", "at": "2026-12-13T21:53:25-05:00"}
+{"gate": "G2", "proposed": "READY", "at": "2026-12-13T21:53:46-05:00"}
+{"gate": "G2", "proposed": "READY", "at": "2026-12-13T21:59:33-05:00"}
+{"gate": "G2", "approved_by": "human:ilver", "approval_at": "2026-12-13T21:59:34-05:00", "at": "2026-12-13T21:59:34-05:00", "transaction_id": "1d08cbd42f18415487254a507f776ced", "waived_upstream": "Línea base aguas arriba (requirements-engineering / business-knowledge) omitida en G0 para greenfield; los entregables de G2 se aprueban como contexto provisional hasta cerrar dicha línea base (excepción CA-04.3 vigente desde G1)."}
+{"task": "T03", "to": "IN_PROGRESS", "at": "2026-12-13T22:02:53-05:00"}
+{"task": "T03", "to": "IN_REVIEW", "at": "2026-12-13T22:05:22-05:00"}
+{"task": "T03", "to": "DONE", "at": "2026-12-13T22:05:23-05:00"}
+{"gate": "G3", "proposed": "READY", "at": "2026-12-13T22:05:41-05:00"}
+{"gate": "G3", "proposed": "READY", "at": "2026-12-13T22:10:06-05:00"}
+{"gate": "G3", "proposed": "READY", "at": "2026-12-13T22:11:53-05:00"}
+{"gate": "G3", "proposed": "READY", "at": "2026-12-13T22:12:42-05:00"}
+{"gate": "G3", "proposed": "READY", "at": "2026-12-13T22:13:14-05:00"}
+{"gate": "G3", "proposed": "READY", "at": "2026-12-13T22:13:56-05:00"}
+{"gate": "G3", "approved_by": "human:ilver", "approval_at": "2026-12-13T22:13:57-05:00", "at": "2026-12-13T22:13:57-05:00", "transaction_id": "495f33d98108445b87c43daa1a21acc1", "waived_upstream": "Línea base aguas arriba (requirements-engineering / business-knowledge) omitida en G0 para greenfield; los ADR de G3 se aprueban como contexto provisional hasta cerrar dicha línea base (excepción CA-04.3 vigente desde G1)."}
+{"task": "T04", "to": "IN_PROGRESS", "at": "2026-12-13T22:30:51-05:00"}
+{"task": "T04", "to": "IN_REVIEW", "at": "2026-12-13T22:32:26-05:00"}
+{"task": "T04", "to": "DONE", "at": "2026-12-13T22:32:27-05:00"}
+{"gate": "G6", "proposed": "READY", "at": "2026-12-13T22:32:44-05:00"}

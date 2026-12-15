@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G5/evidence/validacion-G5-riesgo-huecos-aceptado-2026-12-14.md
+  sha256: ac8232cf9d09da9d450943919fc174f8081400f8d846e4dac5b1660d6ee02fcf
+at: '2026-12-14T22:52:41-05:00'
+actor_authenticated_by_script: false

@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G1/evidence/RCP-001-webdav-document-management.md
+  sha256: e37f83e09df5edd64fb69dba924df1aaf1183fcca1071be2ee1bbb15f7ec6a02
+at: '2026-12-14T22:16:56-05:00'
+actor_authenticated_by_script: false

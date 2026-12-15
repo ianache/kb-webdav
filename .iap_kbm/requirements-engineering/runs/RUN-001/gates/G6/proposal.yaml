@@ -1,0 +1,11 @@
+result: READY
+checks:
+- DSP-001 0.1.0 generado; validate_okf OK; us_ids 0 errores; us_body 0 errores (75
+  avisos de referencias externas)
+- Riesgos heredados aceptados por human:ilver (G3, G4, G5 y business-knowledge); sin
+  nuevos riesgos
+- 'Abiertos no bloqueantes: DSP-Q1 prioridad, DSP-Q2 validación PO, DSP-Q7 V-12, DSP-Q8
+  estado de épicas'
+evidence_refs:
+- D:/02-PERSONAL/01-PROJECTS/44-test-marketplace-plugins/.iap_kbm/requirements-engineering/runs/RUN-001/gates/G6/evidence/validacion-G6-2026-12-14.md
+recorded_at: '2026-12-14T22:59:39-05:00'

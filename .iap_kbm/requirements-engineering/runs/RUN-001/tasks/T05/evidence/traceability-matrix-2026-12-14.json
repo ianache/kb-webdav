@@ -1,0 +1,270 @@
+{
+ "run_id": "RUN-001",
+ "task": "T05",
+ "gate": "G6",
+ "generated_at": "2026-12-14T23:10:00-05:00",
+ "scope_doc": "requirements/scope-packs/DSP-001-webdav-mvp.md",
+ "stories": [
+  {
+   "id": "RCP-001-US-001",
+   "epic": "RCP-001-EPC-001",
+   "version": "0.2.0",
+   "status": "stable",
+   "depends_on": [],
+   "business_refs": [
+    "IMD-001",
+    "BO-004",
+    "BR-005",
+    "BR-006",
+    "BCAP-001",
+    "STK-010"
+   ],
+   "accepted_risks": null,
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-002",
+   "epic": "RCP-001-EPC-001",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-001"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-005",
+    "TRM-018",
+    "TRM-005",
+    "STK-009"
+   ],
+   "accepted_risks": null,
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-003",
+   "epic": "RCP-001-EPC-001",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-002"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-006",
+    "BR-005",
+    "STK-009"
+   ],
+   "accepted_risks": null,
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-004",
+   "epic": "RCP-001-EPC-002",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-002"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-005",
+    "BCAP-001",
+    "BO-004",
+    "TRM-017",
+    "STK-010"
+   ],
+   "accepted_risks": "casos negativos pendientes (G4); PR-01/PR-02",
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-005",
+   "epic": "RCP-001-EPC-002",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-004"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-007",
+    "TRM-015",
+    "STK-009"
+   ],
+   "accepted_risks": null,
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-006",
+   "epic": "RCP-001-EPC-002",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-004"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-008",
+    "BSN-002",
+    "BCAP-006",
+    "STK-008",
+    "STK-010",
+    "TRM-004"
+   ],
+   "accepted_risks": null,
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-007",
+   "epic": "RCP-001-EPC-002",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-004"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-002",
+    "TRM-004",
+    "TRM-017",
+    "STK-010"
+   ],
+   "accepted_risks": "casos negativos pendientes (G4)",
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-008",
+   "epic": "RCP-001-EPC-003",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-002"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-001",
+    "BSN-001",
+    "TRM-003",
+    "STK-010"
+   ],
+   "accepted_risks": "casos negativos pendientes (G4)",
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-009",
+   "epic": "RCP-001-EPC-003",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-008"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-001",
+    "BSN-001",
+    "TRM-003",
+    "STK-010"
+   ],
+   "accepted_risks": null,
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-010",
+   "epic": "RCP-001-EPC-002",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-002",
+    "RCP-001-US-004"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-009",
+    "BR-005",
+    "BSN-003",
+    "STK-010"
+   ],
+   "accepted_risks": "casos negativos pendientes (G4)",
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-011",
+   "epic": "RCP-001-EPC-004",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-002"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-004",
+    "BR-005",
+    "TRM-007",
+    "BCAP-003",
+    "BO-003",
+    "STK-012"
+   ],
+   "accepted_risks": "casos negativos pendientes (G4)",
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-012",
+   "epic": "RCP-001-EPC-004",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-011"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-003",
+    "TRM-007",
+    "BCAP-003",
+    "STK-012"
+   ],
+   "accepted_risks": null,
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-013",
+   "epic": "RCP-001-EPC-004",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-004"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-011",
+    "BR-012",
+    "TRM-012",
+    "TRM-013",
+    "ADR-004",
+    "BCAP-003"
+   ],
+   "accepted_risks": "casos negativos pendientes (G4); lista PII BR-011 (G5)",
+   "test_cases": "no definidos en fuentes"
+  },
+  {
+   "id": "RCP-001-US-014",
+   "epic": "RCP-001-EPC-001",
+   "version": "0.1.0",
+   "status": "stable",
+   "depends_on": [
+    "RCP-001-US-002"
+   ],
+   "business_refs": [
+    "IMD-001",
+    "BR-018",
+    "BR-019",
+    "BR-005",
+    "BCAP-002",
+    "STK-011"
+   ],
+   "accepted_risks": null,
+   "test_cases": "no definidos en fuentes"
+  }
+ ],
+ "criteria_total": 43,
+ "orphan_criteria": [],
+ "note": "Criterio -> BR -> caso de prueba -> evidencia: la parte de caso de prueba y evidencia no existe en el pack; se marca como vacío, no inventado."
+}

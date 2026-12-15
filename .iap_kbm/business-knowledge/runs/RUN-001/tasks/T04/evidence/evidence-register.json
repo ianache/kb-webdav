@@ -1,0 +1,65 @@
+{
+  "run_id": "RUN-001",
+  "task": "T04",
+  "skill": "biz-rules-modeler",
+  "generated_at": "2026-12-13T24:30:00-05:00",
+  "deliverables": [
+    "business/rules/BR-001.md",
+    "business/rules/BR-002.md",
+    "business/rules/BR-003.md",
+    "business/rules/BR-004.md",
+    "business/rules/BR-005.md",
+    "business/rules/BR-006.md",
+    "business/rules/BR-007.md",
+    "business/rules/BR-008.md",
+    "business/rules/BR-009.md",
+    "business/rules/BR-010.md",
+    "business/rules/BR-011.md",
+    "business/rules/BR-012.md",
+    "business/rules/BR-013.md",
+    "business/rules/BR-014.md",
+    "business/rules/BR-015.md",
+    "business/rules/BR-016.md",
+    "business/rules/BR-017.md",
+    "business/rules/CTLG-BR.md"
+  ],
+  "input_json": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T04/reglas.json",
+  "validation": {
+    "rules_check": "17 reglas revisadas, 0 errores",
+    "validate_okf_publication": "OK en 17 reglas + CTLG-BR",
+    "validate_pathmap": "valid=true; CTLG-BR consistente 1:1 con 17 reglas"
+  },
+  "rules_summary": {
+    "total": 17,
+    "by_rule_type": {"restriccion": 8, "validacion": 2, "autorizacion": 2, "alcance": 5},
+    "by_evidence_level": {"fact": 9, "decision": 8}
+  },
+  "open_questions_total": 29,
+  "open_items_main": [
+    "Bloqueo: orden de la cola justa y coexistencia de bloqueos compartidos (BR-001)",
+    "Versiones: criterio de eliminación al superar el límite (BR-002)",
+    "Auditoría: confirmar plazo legal de 10 o 12 años y proceso de eliminación (BR-003)",
+    "Auditoría: comportamiento si el sistema de auditoría no está disponible (BR-004)",
+    "ACL: herencia y administración de permisos (BR-005)",
+    "Revocación: plazo de propagación a sesiones activas (BR-006)",
+    "Cuota: entra o no en fase 1, y asignación por defecto (BR-007)",
+    "Cuarentena: responsable tras agotar reintentos (BR-008)",
+    "Papelera: sin requisito funcional, y si aplica a versiones (BR-009)",
+    "Residencia: regiones fuera de la UE y copias de respaldo (BR-010)",
+    "PII/PHI: definición de datos y proveedor de HSM (BR-011)",
+    "Cifrado: qué datos, si alguno, usarán cifrado en cliente en fases futuras (BR-012)",
+    "Disponibilidad: confirmar si el MVP tiene objetivo distinto del 99.95 % (BR-013)",
+    "WOPI: alcance técnico y relación con OneDrive/Office 365 (BR-014)",
+    "Fase 1: fase de facturación y requisito de modo offline (BR-015)",
+    "Backends: confirmar que los 20+ son instancias de 5 tipos y tratamiento de stores legados (BR-016)",
+    "Namespace: corregir 1.000 millones por cliente en SRC-07 (BR-017)"
+  ],
+  "inferred_links": "Ninguno. Cada regla cita fuente de raw_content o una decisión humana registrada en el run.",
+  "source_notes": [
+    "Las decisiones de G3 se citan desde evidence/T03/decisiones-contradicciones-G3.md, no desde BCP-001 (draft).",
+    "ADR-004 y CLAUDE.md no se usan como fuente de reglas: ADR-004 está en draft y bloquearía la promoción."
+  ],
+  "readiness": "CONDITIONAL",
+  "readiness_reason": "17 reglas con fuente y ejemplos válidos e inválidos; 29 preguntas abiertas con responsable, algunas bloqueantes para promover BR a stable",
+  "human_decision_required": true
+}

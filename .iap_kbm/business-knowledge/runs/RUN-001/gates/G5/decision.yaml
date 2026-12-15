@@ -1,0 +1,6 @@
+actor: human:ilver
+evidence:
+  path: gates/G5/evidence/validacion-G5-revalidacion-2026-12-14.md
+  sha256: 1cf81518b9d620591a21a802350d265b5a760d3bf4e8a0efe8534b329f8fd7a9
+at: '2026-12-14T22:36:33-05:00'
+actor_authenticated_by_script: false

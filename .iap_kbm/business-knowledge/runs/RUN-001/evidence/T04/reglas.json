@@ -1,0 +1,812 @@
+[
+  {
+    "title": "Bloqueo exclusivo para escritura, compartido para lectura",
+    "description": "Un archivo admite como máximo un bloqueo exclusivo activo, que habilita escritura. Los bloqueos expiran a las 24 horas.",
+    "statement": "Un bloqueo exclusivo activo impide cualquier otro bloqueo de escritura; el solicitante queda en cola.",
+    "owner": "human:ilver",
+    "rule_type": "restriccion",
+    "origin": "SRC-02 FR-4.1 a FR-4.3; SRC-05 Edge Case 1",
+    "evidence_level": "fact",
+    "conditions": [
+      "Existe un bloqueo exclusivo activo sobre el archivo"
+    ],
+    "states": [
+      "exclusivo activo",
+      "compartido activo",
+      "expirado (24 h)"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "A obtiene el bloqueo exclusivo y B queda en cola"
+      },
+      {
+        "kind": "invalido",
+        "case": "A y B obtienen cada uno un bloqueo exclusivo sobre el mismo archivo"
+      }
+    ],
+    "terms": [
+      "TRM-003"
+    ],
+    "capabilities": [
+      "BCAP-001"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — FR-4"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/05-USE_CASES_SCENARIOS.md",
+        "title": "Use Cases — Edge Case 1"
+      }
+    ],
+    "open_questions": [
+      "Pendiente: si los bloqueos compartidos de lectura conviven con un bloqueo exclusivo (responsable: Lead Architect)"
+    ],
+    "id": "BR-001"
+  },
+  {
+    "title": "Número máximo de versiones por documento según fase",
+    "description": "El número de versiones que se conserva por documento depende de la fase: 5 en el MVP (M0–6) y 100 desde la fase 2 (M6–12). Al superar el límite se elimina la versión más antigua.",
+    "statement": "Un documento en el MVP conserva hasta 5 versiones; desde la fase 2, hasta 100.",
+    "owner": "human:ilver",
+    "rule_type": "alcance",
+    "origin": "SRC-02 FR-3.1; SRC-06 Phase 1 y Phase 2; decisión RCP-001 C-08",
+    "evidence_level": "decision",
+    "conditions": [
+      "El documento pertenece a la fase MVP o a la fase 2"
+    ],
+    "states": [
+      "MVP (M0–6)",
+      "fase 2 (M6–12)"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Documento con 5 versiones en el MVP"
+      },
+      {
+        "kind": "invalido",
+        "case": "Documento con 6 versiones en el MVP"
+      }
+    ],
+    "terms": [
+      "TRM-004"
+    ],
+    "capabilities": [
+      "BCAP-001"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — FR-3.1"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/06-ARCHITECTURE_VISION.md",
+        "title": "Architecture Vision — Phase 1 y Phase 2"
+      },
+      {
+        "id": "src-3",
+        "resource": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T03/decisiones-contradicciones-G3.md",
+        "title": "Decisiones humanas G3 (RCP-001 C-08)"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-002"
+  },
+  {
+    "title": "Conservación de registros de auditoría durante 12 años",
+    "description": "Los registros de auditoría se conservan 12 años. Al cumplir 12 años el registro se archiva en S3 Glacier y se borra solo tras revisión de compliance.",
+    "statement": "Un registro de auditoría no se elimina antes de cumplir 12 años desde su creación.",
+    "owner": "human:ilver",
+    "rule_type": "restriccion",
+    "origin": "SRC-04 Security Constraints (12 años); SRC-04 Data Retention (10 años); decisión RCP-001 C-04",
+    "evidence_level": "decision",
+    "conditions": [
+      "Existe un registro de auditoría creado"
+    ],
+    "states": [
+      "vigente (menos de 12 años)",
+      "vencido (12 años o más)"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Registro de 11 años todavía conservado"
+      },
+      {
+        "kind": "invalido",
+        "case": "Registro de 2 años eliminado"
+      }
+    ],
+    "terms": [
+      "TRM-007"
+    ],
+    "capabilities": [
+      "BCAP-003"
+    ],
+    "objectives": [
+      "BO-003"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+        "title": "Architectural Constraints — Security y Data Retention"
+      },
+      {
+        "id": "src-2",
+        "resource": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T03/decisiones-contradicciones-G3.md",
+        "title": "Decisiones humanas G3 (RCP-001 C-04)"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-003"
+  },
+  {
+    "title": "Toda operación sobre documentos genera registro de auditoría",
+    "description": "Cada operación sobre documentos genera un registro de auditoría con usuario, archivo, fecha y tipo de operación, sin huecos.",
+    "statement": "Ninguna operación sobre documentos se da por completada sin su registro de auditoría; si el registro no puede escribirse, la operación se rechaza.",
+    "owner": "human:ilver",
+    "rule_type": "restriccion",
+    "origin": "SRC-02 NFR-4.5; SRC-05 UC-5 (100 % de operaciones registradas)",
+    "evidence_level": "fact",
+    "conditions": [
+      "Se ejecuta una operación sobre un documento"
+    ],
+    "states": [
+      "no aplica: registro inmutable (propuesta aceptada)"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Subida completada con registro de usuario y fecha"
+      },
+      {
+        "kind": "invalido",
+        "case": "Borrado completado sin registro de auditoría"
+      }
+    ],
+    "terms": [
+      "TRM-007"
+    ],
+    "capabilities": [
+      "BCAP-003"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — NFR-4.5"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/05-USE_CASES_SCENARIOS.md",
+        "title": "Use Cases — UC-5"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-004"
+  },
+  {
+    "title": "Operaciones sobre archivos requieren permiso en la ACL",
+    "description": "Cada operación sobre un archivo o namespace exige el permiso correspondiente en la ACL: lectura, escritura, borrado, compartir o administración. El permiso de administración lo concede el administrador del tenant.",
+    "statement": "Una operación sin el permiso correspondiente se rechaza.",
+    "owner": "human:ilver",
+    "rule_type": "autorizacion",
+    "origin": "SRC-02 FR-2.2; SRC-05 UC-1 paso 4",
+    "evidence_level": "fact",
+    "conditions": [
+      "El usuario está autenticado",
+      "La operación afecta a un archivo o namespace"
+    ],
+    "states": [
+      "permiso concedido",
+      "permiso revocado"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Usuario con permiso de escritura guarda un archivo"
+      },
+      {
+        "kind": "invalido",
+        "case": "Usuario solo con lectura intenta sobrescribir un archivo"
+      }
+    ],
+    "terms": [
+      "TRM-005"
+    ],
+    "capabilities": [
+      "BCAP-001"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — FR-2.2"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/05-USE_CASES_SCENARIOS.md",
+        "title": "Use Cases — UC-1"
+      }
+    ],
+    "open_questions": [
+      "No se definen reglas de herencia de ACL entre namespace y carpetas (responsable: Lead Architect)"
+    ],
+    "id": "BR-005"
+  },
+  {
+    "title": "Revocación de permiso aplicada a sesiones activas",
+    "description": "Un permiso revocado se aplica a las sesiones activas en un máximo de 5 minutos (caché de permisos). Si el proveedor de identidad cae, la caché de credenciales puede extenderse hasta 60 minutos.",
+    "statement": "Transcurridos como máximo 5 minutos desde la revocación, una operación de escritura del usuario revocado recibe 403 con el motivo.",
+    "owner": "human:ilver",
+    "rule_type": "autorizacion",
+    "origin": "SRC-05 Scenario C",
+    "evidence_level": "fact",
+    "conditions": [
+      "El permiso se revoca durante una sesión activa"
+    ],
+    "states": [
+      "revocado"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Guardado a las 3:05 PM tras revocar el permiso a las 3:00 PM: 403 con motivo"
+      },
+      {
+        "kind": "invalido",
+        "case": "Guardado aceptado después de la revocación"
+      }
+    ],
+    "terms": [
+      "TRM-005"
+    ],
+    "capabilities": [
+      "BCAP-001"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/05-USE_CASES_SCENARIOS.md",
+        "title": "Use Cases — Scenario C"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-006"
+  },
+  {
+    "title": "Rechazo de subidas que superan la cuota de almacenamiento",
+    "description": "Si la subida supera la cuota del cliente al completarse, se rechaza con 507 y se elimina la parte subida. La cuota entra en la fase 1.",
+    "statement": "Una subida que supera la cuota de almacenamiento del cliente no se acepta y no deja archivo parcial.",
+    "owner": "human:ilver",
+    "rule_type": "validacion",
+    "origin": "SRC-05 Edge Case 2",
+    "evidence_level": "fact",
+    "conditions": [
+      "Hay una subida en curso",
+      "El espacio usado más el tamaño de la subida supera la cuota del cliente"
+    ],
+    "states": [
+      "subida en curso",
+      "rechazada (507)"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Subida de 100 GB con cuota de 50 GB: 507 y sin archivo parcial"
+      },
+      {
+        "kind": "invalido",
+        "case": "Subida aceptada aunque supera la cuota"
+      }
+    ],
+    "terms": [
+      "TRM-015",
+      "TRM-005"
+    ],
+    "capabilities": [
+      "BCAP-005"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/05-USE_CASES_SCENARIOS.md",
+        "title": "Use Cases — Edge Case 2"
+      }
+    ],
+    "open_questions": [
+      "No se definen cuotas por defecto ni su asignación por cliente (responsable: VP de Producto)"
+    ],
+    "id": "BR-007"
+  },
+  {
+    "title": "Cuarentena de archivos con checksum incorrecto",
+    "description": "Un archivo cuyo checksum no coincide tras la transferencia pasa a cuarentena, se reintenta hasta 3 veces y se ofrece la versión anterior. La cuarentena la gestiona el Support Manager.",
+    "statement": "Un archivo con checksum incorrecto no queda disponible como versión válida.",
+    "owner": "human:ilver",
+    "rule_type": "validacion",
+    "origin": "SRC-05 Edge Case 3; SRC-02 DQR-2",
+    "evidence_level": "fact",
+    "conditions": [
+      "La transferencia ha terminado",
+      "El checksum no coincide"
+    ],
+    "states": [
+      "válido",
+      "en cuarentena"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Checksum coincide: archivo disponible"
+      },
+      {
+        "kind": "invalido",
+        "case": "Checksum no coincide y el archivo aparece como válido"
+      }
+    ],
+    "capabilities": [
+      "BCAP-004"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/05-USE_CASES_SCENARIOS.md",
+        "title": "Use Cases — Edge Case 3"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — DQR-2"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-008"
+  },
+  {
+    "title": "Borrado definitivo tras 30 días en papelera",
+    "description": "Los datos eliminados se conservan 30 días en papelera antes del borrado definitivo. Esta regla entra en la fase 1 como requisito (propuesta aceptada).",
+    "statement": "Un dato eliminado no se borra de forma definitiva antes de 30 días desde su eliminación.",
+    "owner": "human:ilver",
+    "rule_type": "restriccion",
+    "origin": "SRC-04 Data Retention (soft-delete con ventana de 30 días)",
+    "evidence_level": "fact",
+    "conditions": [
+      "Un dato se marca como eliminado"
+    ],
+    "states": [
+      "en papelera",
+      "borrado definitivo"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Archivo recuperable al día 20"
+      },
+      {
+        "kind": "invalido",
+        "case": "Archivo recuperado al día 31"
+      }
+    ],
+    "capabilities": [
+      "BCAP-001"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+        "title": "Architectural Constraints — Data Retention"
+      }
+    ],
+    "open_questions": [
+      "No se define si la ventana de 30 días aplica también a las versiones (responsable: Product Manager)"
+    ],
+    "id": "BR-009"
+  },
+  {
+    "title": "Datos de clientes sujetos al RGPD permanecen en la UE",
+    "description": "Los datos de clientes sujetos al RGPD se almacenan en la UE. Los backups siguen la misma residencia que los datos.",
+    "statement": "Un dato de cliente sujeto al RGPD no se almacena fuera de la UE.",
+    "owner": "human:ilver",
+    "rule_type": "restriccion",
+    "origin": "SRC-04 Storage Constraints (GDPR); SRC-02 CMP-2",
+    "evidence_level": "fact",
+    "conditions": [
+      "El cliente está sujeto al RGPD"
+    ],
+    "states": [
+      "residencia UE"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Datos de cliente de la UE en región de la UE"
+      },
+      {
+        "kind": "invalido",
+        "case": "Copia de datos de cliente de la UE en región fuera de la UE"
+      }
+    ],
+    "terms": [
+      "TRM-011"
+    ],
+    "capabilities": [
+      "BCAP-004"
+    ],
+    "objectives": [
+      "BO-003"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+        "title": "Architectural Constraints — Storage Constraints"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — CMP-2"
+      }
+    ],
+    "open_questions": [
+      "Definir las regiones para clientes CCPA y LGPD antes de GA (responsable: CISO)"
+    ],
+    "id": "BR-010"
+  },
+  {
+    "title": "Claves de datos PII y PHI gestionadas en HSM",
+    "description": "Las claves de cifrado de datos PII y PHI se gestionan en HSM, y el contenido se cifra en reposo.",
+    "statement": "Una clave de cifrado de un dato PII o PHI no se guarda fuera de un HSM.",
+    "owner": "human:ilver",
+    "rule_type": "restriccion",
+    "origin": "SRC-04 Security Constraints (HSM para PII/PHI); SRC-02 NFR-4.2",
+    "evidence_level": "fact",
+    "conditions": [
+      "El dato está clasificado como PII o PHI"
+    ],
+    "states": [
+      "cifrado en reposo"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Clave de cifrado de un dato PHI almacenada en HSM"
+      },
+      {
+        "kind": "invalido",
+        "case": "Clave de cifrado de un dato PHI en un fichero de configuración"
+      }
+    ],
+    "terms": [
+      "TRM-012"
+    ],
+    "capabilities": [
+      "BCAP-003"
+    ],
+    "objectives": [
+      "BO-003"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+        "title": "Architectural Constraints — Security Constraints"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — NFR-4.2"
+      }
+    ],
+    "open_questions": [
+      "No se define qué datos son PII ni cuáles son PHI (responsable: CISO)",
+      "No se decide el proveedor de HSM (responsable: Lead Architect)"
+    ],
+    "id": "BR-011"
+  },
+  {
+    "title": "Cifrado en servidor en el MVP, sin cifrado de extremo a extremo",
+    "description": "En el MVP el contenido se cifra en servidor con claves en HSM. El cifrado de extremo a extremo en cliente no forma parte del MVP. El cifrado de extremo a extremo se registra como condición futura y no se implementa en el MVP.",
+    "statement": "En el MVP no se permite una operación de búsqueda, diff o compresión sobre contenido cifrado en cliente.",
+    "owner": "human:ilver",
+    "rule_type": "alcance",
+    "origin": "Decisión RCP-001 C-05 (human:ilver); SRC-05 Scenario B (cifrado en cliente, en conflicto)",
+    "evidence_level": "decision",
+    "conditions": [
+      "Se trata de un dato del MVP"
+    ],
+    "states": [
+      "MVP",
+      "fase futura"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Búsqueda de texto completo sobre un archivo del MVP cifrado en servidor"
+      },
+      {
+        "kind": "invalido",
+        "case": "Búsqueda de texto completo sobre un archivo cifrado en cliente en el MVP"
+      }
+    ],
+    "terms": [
+      "TRM-013",
+      "TRM-012"
+    ],
+    "capabilities": [
+      "BCAP-003"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T03/decisiones-contradicciones-G3.md",
+        "title": "Decisiones humanas G3 (RCP-001 C-05)"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/05-USE_CASES_SCENARIOS.md",
+        "title": "Use Cases — Scenario B"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-012"
+  },
+  {
+    "title": "Objetivos de disponibilidad, RTO y RPO",
+    "description": "La disponibilidad mensual objetivo del MVP es 99.9 %, y la de GA es 99.95 %. El RTO objetivo es 15 minutos y el RPO objetivo es 5 minutos.",
+    "statement": "Disponibilidad mensual objetivo: 99.9 % en el MVP y 99.95 % en GA. RTO: 15 minutos. RPO: 5 minutos.",
+    "owner": "human:ilver",
+    "rule_type": "restriccion",
+    "origin": "Decisión BOQ-11 (human:ilver), con SLA del MVP fijado en 99.9 % por human:ilver; SRC-02 NFR-3.1 y NFR-3.2",
+    "evidence_level": "decision",
+    "conditions": [
+      "Se mide la disponibilidad del servicio en un mes de 30 días"
+    ],
+    "states": [
+      "dentro de objetivo",
+      "fuera de objetivo"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Caída de 20 minutos en un mes de 30 días: dentro del objetivo de 99.9 % del MVP"
+      },
+      {
+        "kind": "invalido",
+        "case": "Caída de 50 minutos en un mes de 30 días: fuera del objetivo de 99.9 % (unos 43.2 minutos)"
+      }
+    ],
+    "terms": [
+      "TRM-008",
+      "TRM-009",
+      "TRM-010"
+    ],
+    "capabilities": [
+      "BCAP-004"
+    ],
+    "objectives": [
+      "BO-002"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T03/decisiones-contradicciones-G3.md",
+        "title": "Decisión BOQ-11 (human:ilver)"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — NFR-3.1 y NFR-3.2"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-013"
+  },
+  {
+    "title": "Edición Office en línea mediante WOPI; acceso de escritorio mediante WebDAV",
+    "description": "La edición de documentos Office en el navegador se realiza con WOPI; su alcance técnico se define en un ADR propio de architecture-design. El acceso de escritorio se realiza con WebDAV.",
+    "statement": "La edición Office en navegador usa WOPI; OneDrive queda fuera salvo decisión contraria.",
+    "owner": "human:ilver",
+    "rule_type": "alcance",
+    "origin": "Decisión BOQ-10 (human:ilver); SRC-01 Success Criteria; SRC-05 UC-2",
+    "evidence_level": "decision",
+    "conditions": [
+      "El usuario edita un documento Office en el navegador"
+    ],
+    "states": [
+      "WOPI",
+      "WebDAV (escritorio)"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Edición en navegador de un .docx mediante WOPI"
+      },
+      {
+        "kind": "invalido",
+        "case": "Edición en navegador de un .docx mediante WebDAV"
+      }
+    ],
+    "terms": [
+      "TRM-014",
+      "TRM-001"
+    ],
+    "capabilities": [
+      "BCAP-001"
+    ],
+    "objectives": [
+      "BO-004"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T03/decisiones-contradicciones-G3.md",
+        "title": "Decisión BOQ-10 (human:ilver)"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/05-USE_CASES_SCENARIOS.md",
+        "title": "Use Cases — UC-2"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-014"
+  },
+  {
+    "title": "Alcance de fase 1: modo offline y correo transaccional dentro, facturación fuera",
+    "description": "En la fase 1 entran el modo offline de cliente (requisito derivado de SRC-05 Scenario A) y el correo transaccional. La facturación queda fuera. La facturación entra en la fase 2.",
+    "statement": "La facturación no forma parte de la fase 1.",
+    "owner": "human:ilver",
+    "rule_type": "alcance",
+    "origin": "Decisión BOQ-08 (human:ilver); SRC-07 Integration Points; SRC-05 Scenario A",
+    "evidence_level": "decision",
+    "conditions": [
+      "Se planifica el alcance de la fase 1"
+    ],
+    "states": [
+      "fase 1",
+      "fuera de alcance"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Sincronización diferida de un cliente móvil en fase 1"
+      },
+      {
+        "kind": "invalido",
+        "case": "Integración de facturación con Stripe en fase 1"
+      }
+    ],
+    "capabilities": [
+      "BCAP-005"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T03/decisiones-contradicciones-G3.md",
+        "title": "Decisión BOQ-08 (human:ilver)"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/07-INTEGRATION_CONSIDERATIONS.md",
+        "title": "Integration Considerations — Integration Points"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-015"
+  },
+  {
+    "title": "Adaptadores para cinco tipos de backend de almacenamiento",
+    "description": "El servicio implementa adaptadores para S3, GCS, Azure Blob, NFS y MinIO. Los más de 20 backends existentes son instancias configuradas de esos tipos. Los stores legados (Oracle 11g y PostgreSQL 9.6) se tratan como integración, no como backend (BOQ-09).",
+    "statement": "Un backend de tipo no soportado no se registra como backend de almacenamiento.",
+    "owner": "human:ilver",
+    "rule_type": "alcance",
+    "origin": "SRC-02 FR-5.1; SRC-04 Storage Constraints; decisión RCP-001 C-09",
+    "evidence_level": "decision",
+    "conditions": [
+      "Se registra un backend de almacenamiento"
+    ],
+    "states": [
+      "tipo soportado",
+      "tipo no soportado"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Backend Azure Blob registrado mediante configuración"
+      },
+      {
+        "kind": "invalido",
+        "case": "Backend de tipo Ceph registrado sin adaptador"
+      }
+    ],
+    "terms": [
+      "TRM-006"
+    ],
+    "capabilities": [
+      "BCAP-004"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — FR-5.1"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+        "title": "Architectural Constraints — Storage Constraints"
+      },
+      {
+        "id": "src-3",
+        "resource": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T03/decisiones-contradicciones-G3.md",
+        "title": "Decisiones humanas G3 (RCP-001 C-09)"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-016"
+  },
+  {
+    "title": "Escala mínima comprometida y techo de archivos por namespace",
+    "description": "Cada namespace admite como mínimo 1 millón de archivos comprometidos y tiene un techo de diseño de 1.000 millones. SRC-07 habla de 1.000 millones por cliente; esta regla lo toma como techo por namespace.",
+    "statement": "Un namespace no admite más de 1.000 millones de archivos en el diseño actual.",
+    "owner": "human:ilver",
+    "rule_type": "restriccion",
+    "origin": "SRC-02 NFR-2.4; SRC-04 Storage Constraints; decisión RCP-001 C-12",
+    "evidence_level": "decision",
+    "conditions": [
+      "Se cuentan los archivos de un namespace"
+    ],
+    "states": [
+      "dentro del mínimo comprometido",
+      "dentro del techo de diseño",
+      "por encima del techo"
+    ],
+    "examples": [
+      {
+        "kind": "valido",
+        "case": "Namespace con 5 millones de archivos"
+      },
+      {
+        "kind": "invalido",
+        "case": "Namespace con 1.200 millones de archivos"
+      }
+    ],
+    "terms": [
+      "TRM-005"
+    ],
+    "capabilities": [
+      "BCAP-004"
+    ],
+    "objectives": [
+      "BO-002"
+    ],
+    "sources": [
+      {
+        "id": "src-1",
+        "resource": "raw_content/02-REQUIREMENTS.md",
+        "title": "Requirements Specification — NFR-2.4"
+      },
+      {
+        "id": "src-2",
+        "resource": "raw_content/04-ARCHITECTURAL_CONSTRAINTS.md",
+        "title": "Architectural Constraints — Storage Constraints"
+      },
+      {
+        "id": "src-3",
+        "resource": ".iap_kbm/business-knowledge/runs/RUN-001/evidence/T03/decisiones-contradicciones-G3.md",
+        "title": "Decisiones humanas G3 (RCP-001 C-12)"
+      }
+    ],
+    "open_questions": [],
+    "id": "BR-017"
+  }
+]
